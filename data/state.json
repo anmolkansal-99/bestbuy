@@ -1190,6 +1190,18 @@
       "sku": "20208436",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-a16-16-165hz-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-512gb-ssd-geforce-rtx-5060-windows-11-jaeger-grey/20208436"
     },
+    "20208440": {
+      "brand": "ASUS",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-10-29T07:26:59.347Z",
+      "goneAt": "2026-11-28T23:54:47.809Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20208/20208440.jpeg",
+      "name": "Open Box - ASUS TUF F16 16\" Gaming Laptop - Off Black (Intel Core i7 14650HX/16GB RAM/512GB SSD/GeForce RTX 5060/Win11)",
+      "price": 1624.99,
+      "regularPrice": 1899.99,
+      "sku": "20208440",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-f16-16-gaming-laptop-off-black-intel-core-i7-14650hx-16gb-ram-512gb-ssd-geforce-rtx-5060-win11/20208440"
+    },
     "20208757": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1644,7 +1656,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/187/18729/18729614.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) Lenovo Legion S7 15IMH5 Laptop | 15.6\" 1920x1080 FHD | Core i7 - 10875H - 1TB SSD Hard Drive - 16GB RAM - Nvidia GeForce RTX 2060 | 8 cores @ 5.1 GHz Win",
       "price": 849.99,
@@ -1714,7 +1726,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/192/19284/19284590.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS TUF Gaming F17 17.3\" Gaming Laptop - Mecha Grey (Intel Core 5 210H/16GB RAM/1TB SSD/GeForce RTX 4050)",
       "price": 1404.95,
@@ -2987,45 +2999,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-mecha-grey-intel-core-5-205h-16gb-ram-512gb-ssd-geforce-rtx-3050/20200951"
     },
-    "20208440": {
-      "availabilityText": "",
-      "brand": "ASUS",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-10-29T07:26:59.347Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20208/20208440.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - ASUS TUF F16 16\" Gaming Laptop - Off Black (Intel Core i7 14650HX/16GB RAM/512GB SSD/GeForce RTX 5060/Win11)",
-      "price": 1624.99,
-      "priceHistory": [
-        {
-          "p": 1624.99,
-          "t": "2026-11-25T00:46:27.851Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1899.99,
-      "relistedAt": "2026-11-25T00:46:27.851Z",
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "20208440",
-      "specs": {
-        "cpu": "Intel Core i7 14650HX",
-        "gpu": "GeForce RTX 5060",
-        "ram": "16GB RAM",
-        "screen": "16\"",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-f16-16-gaming-laptop-off-black-intel-core-i7-14650hx-16gb-ram-512gb-ssd-geforce-rtx-5060-win11/20208440"
-    },
     "20264702": {
       "availabilityText": "",
       "brand": null,
@@ -3064,5 +3037,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-11-28T18:31:46.797Z"
+  "updatedAt": "2026-11-28T23:54:47.809Z"
 }
