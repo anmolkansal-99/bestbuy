@@ -2781,7 +2781,7 @@
       "ratingCount": 0,
       "regularPrice": 1799.99,
       "relistedAt": "2026-11-21T00:15:47.861Z",
-      "saleEndDate": "2026-11-30T07:00:00.000Z",
+      "saleEndDate": null,
       "seller": null,
       "sku": "20171624",
       "specs": {
@@ -2988,5 +2988,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-11-29T13:40:33.539Z"
+  "updatedAt": "2026-11-30T12:25:53.267Z"
 }
