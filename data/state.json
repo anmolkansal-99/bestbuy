@@ -602,6 +602,18 @@
       "sku": "19447563",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-hp-victus-15-6-gaming-laptop-mica-silver-intel-core-i5-13420h-16gb-ram-512gb-ssd-rtx-4050/19447563"
     },
+    "19451561": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-11-10T17:58:31.682Z",
+      "goneAt": "2026-12-05T17:26:44.625Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19451/19451561.jpeg",
+      "name": "Refurbished (Excellent) - Acer Nitro V 15.6\" Gaming Laptop (AMD Ryzen 5 7535HS/8GB RAM/512GB SSD/RTX3050/Windows 11)",
+      "price": 829.95,
+      "regularPrice": 1099.95,
+      "sku": "19451561",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-acer-nitro-v-15-6-gaming-laptop-amd-ryzen-5-7535hs-8gb-ram-512gb-ssd-rtx3050-windows-11/19451561"
+    },
     "19466145": {
       "brand": "Acer",
       "condition": "Open Box",
@@ -817,6 +829,18 @@
       "regularPrice": 1279.99,
       "sku": "19647172",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-legion-5i-15-1-gaming-laptop-eclipse-black-intel-core-ultra-7-255hx-16gb-ram-1tb-ssd-rtx-5050/19647172"
+    },
+    "19647580": {
+      "brand": "ASUS",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-10-29T07:26:59.347Z",
+      "goneAt": "2026-12-05T17:26:44.625Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19647/19647580.jpeg",
+      "name": "Open Box - ASUS ROG Strix G16 16\" 240Hz HDR Gaming Laptop - Intel Core i7-14650HX - 16GB DDR5 - 1TB SSD - RTX 5050 - Windows 11 Home - Eclipse Grey",
+      "price": 1849.95,
+      "regularPrice": 2449.95,
+      "sku": "19647580",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-strix-g16-16-240hz-hdr-gaming-laptop-intel-core-i7-14650hx-16gb-ddr5-1tb-ssd-rtx-5050-windows-11-home-eclipse-grey/19647580"
     },
     "19669409": {
       "brand": "ASUS",
@@ -1947,49 +1971,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-180hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr4-1tb-ssd-rtx-5060-windows-11-shale-black-1-year-warranty/19449876"
     },
-    "19451561": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-10T17:58:31.682Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19451/19451561.jpeg",
-      "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) - Acer Nitro V 15.6\" Gaming Laptop (AMD Ryzen 5 7535HS/8GB RAM/512GB SSD/RTX3050/Windows 11)",
-      "price": 829.95,
-      "priceHistory": [
-        {
-          "p": 809.95,
-          "t": "2026-12-01T19:57:56.910Z"
-        },
-        {
-          "p": 829.95,
-          "t": "2026-12-03T17:44:12.006Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1099.95,
-      "relistedAt": "2026-12-01T19:57:56.910Z",
-      "saleEndDate": null,
-      "seller": "Tech Outlet Center",
-      "sku": "19451561",
-      "specs": {
-        "cpu": "AMD Ryzen 5 7535HS",
-        "ram": "8GB RAM",
-        "screen": "15.6\"",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-acer-nitro-v-15-6-gaming-laptop-amd-ryzen-5-7535hs-8gb-ram-512gb-ssd-rtx3050-windows-11/19451561"
-    },
     "19458354": {
       "availabilityText": "",
       "brand": "Acer",
@@ -2074,7 +2055,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19471/19471558.webp",
       "lastPriceChangeAt": "2026-11-22T21:14:00.454Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Acer Nitro V 15 15.6\" 165Hz Gaming Laptop - AMD Ryzen 7 7735HS - 16GB DDR5 - 512GB SSD - RTX 4050 - Windows 11 - Shale Black - w/ 1 Year Warranty",
       "price": 1550,
@@ -2466,51 +2447,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-6-gaming-laptop-black-intel-core-i7-13620h-16gb-ram-512gb-ssd-rtx-5050-windows-11/19614883"
     },
-    "19647580": {
-      "availabilityText": "",
-      "brand": "ASUS",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-10-29T07:26:59.347Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19647/19647580.jpeg",
-      "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - ASUS ROG Strix G16 16\" 240Hz HDR Gaming Laptop - Intel Core i7-14650HX - 16GB DDR5 - 1TB SSD - RTX 5050 - Windows 11 Home - Eclipse Grey",
-      "price": 1849.95,
-      "priceHistory": [
-        {
-          "p": 1834.95,
-          "t": "2026-11-13T21:43:26.303Z"
-        },
-        {
-          "p": 1799.95,
-          "t": "2026-11-19T21:47:23.810Z"
-        },
-        {
-          "p": 1849.95,
-          "t": "2026-12-03T17:44:12.006Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2449.95,
-      "relistedAt": "2026-11-13T21:43:26.303Z",
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "19647580",
-      "specs": {
-        "refresh": "240 Hz",
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-strix-g16-16-240hz-hdr-gaming-laptop-intel-core-i7-14650hx-16gb-ddr5-1tb-ssd-rtx-5050-windows-11-home-eclipse-grey/19647580"
-    },
     "19743701": {
       "availabilityText": "",
       "brand": "MSI",
@@ -2840,11 +2776,11 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20171/20171454.jpeg",
-      "lastPriceChangeAt": "2026-12-05T08:31:37.175Z",
+      "lastPriceChangeAt": "2026-12-05T17:26:44.625Z",
       "missCount": 0,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/16GB RAM/1TB SSD/GeForce RTX 5050/Windows 11 Home)",
-      "price": 1729.99,
+      "price": 1759.99,
       "priceHistory": [
         {
           "p": 1899.99,
@@ -2869,14 +2805,18 @@
         {
           "p": 1729.99,
           "t": "2026-12-05T08:31:37.175Z"
+        },
+        {
+          "p": 1759.99,
+          "t": "2026-12-05T17:26:44.625Z"
         }
       ],
       "rating": null,
       "ratingCount": 0,
-      "regularPrice": 2699.99,
+      "regularPrice": 1799.99,
       "relistedAt": "2026-11-24T16:15:06.589Z",
-      "saleEndDate": "2027-01-01T06:59:59.000Z",
-      "seller": "Unicore Wholesale Com",
+      "saleEndDate": null,
+      "seller": "PRO OB",
       "sku": "20171454",
       "specs": {
         "cpu": "AMD Ryzen 7 260",
@@ -3184,7 +3124,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20266/20266068.jpeg",
       "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5060 - Win11 Home - Luna Grey",
       "price": 1584.99,
@@ -3392,5 +3332,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-05T08:31:37.175Z"
+  "updatedAt": "2026-12-05T17:26:44.625Z"
 }
