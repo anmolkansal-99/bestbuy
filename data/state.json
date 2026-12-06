@@ -830,6 +830,18 @@
       "sku": "19613189",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-f16-16-gaming-laptop-intel-core-5-210h-16gb-ram-512gb-ssd-geforce-rtx-3050/19613189"
     },
+    "19613661": {
+      "brand": "ASUS",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-03T21:10:32.371Z",
+      "goneAt": "2026-12-06T13:14:59.861Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19613/19613661.jpeg",
+      "name": "Open Box - ASUS TUF Gaming A16 16\" Gaming Laptop - Mecha Grey (AMD Ryzen 7 7445HS/16GB RAM/512GB SSD/RTX 4050)",
+      "price": 1364.95,
+      "regularPrice": 1699.95,
+      "sku": "19613661",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-a16-16-gaming-laptop-mecha-grey-amd-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050/19613661"
+    },
     "19647172": {
       "brand": "Lenovo",
       "condition": "Open Box",
@@ -1561,6 +1573,18 @@
       "regularPrice": 1699.99,
       "sku": "20345167",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5050-windows-11-home-luna-grey/20345167"
+    },
+    "20355861": {
+      "brand": "MSI",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-05T00:52:32.905Z",
+      "goneAt": "2026-12-06T13:14:59.861Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20355/20355861.jpeg",
+      "name": "Open Box - MSI Thin 15 15.6\" 144Hz Gaming Laptop - Intel Core i7-13620H - 16GB DDR4 - 512GB SSD - RTX 3050 - Windows 11 - Cosmos Grey",
+      "price": 1119.95,
+      "regularPrice": 1299.95,
+      "sku": "20355861",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-thin-15-15-6-144hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr4-512gb-ssd-rtx-3050-windows-11-cosmos-grey/20355861"
     }
   },
   "lastHeartbeatAt": "2026-11-18T08:39:02.315Z",
@@ -1827,7 +1851,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19333/19333765.jpeg",
       "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished(Excellent) MSI Official Authorized Refurbished Codex R Gaming PC, Intel Core i5-12400F, GeForce RTX 4060Ti, 16GB DDR5, 1TB SSD, RGB Fan, Windows 11 H, Keyboard + Mouse",
       "price": 1499.99,
@@ -2345,50 +2369,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-15-15-6-gaming-laptop-cosmos-grey-intel-ci7-13620h-512gb-16gb-ram-geforce-rtx-4050/19613186"
     },
-    "19613661": {
-      "availabilityText": "",
-      "brand": "ASUS",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-03T21:10:32.371Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19613/19613661.jpeg",
-      "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - ASUS TUF Gaming A16 16\" Gaming Laptop - Mecha Grey (AMD Ryzen 7 7445HS/16GB RAM/512GB SSD/RTX 4050)",
-      "price": 1364.95,
-      "priceHistory": [
-        {
-          "p": 1329.95,
-          "t": "2026-12-01T19:57:56.910Z"
-        },
-        {
-          "p": 1364.95,
-          "t": "2026-12-03T17:44:12.006Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1699.95,
-      "relistedAt": "2026-12-01T19:57:56.910Z",
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "19613661",
-      "specs": {
-        "cpu": "AMD Ryzen 7 7445HS",
-        "gpu": "RTX 4050",
-        "ram": "16GB RAM",
-        "screen": "16\"",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-a16-16-gaming-laptop-mecha-grey-amd-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050/19613661"
-    },
     "19614883": {
       "availabilityText": "",
       "brand": "Acer",
@@ -2825,7 +2805,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20171/20171461.jpeg",
       "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - HP Victus 15.6\" 144Hz Gaming Laptop PC - AMD Ryzen 5 8645HS - 8GB DDR5 RAM - 512GB SSD - GeForce RTX 2050 - Windows 11 Home - Mica Silver",
       "price": 879.99,
@@ -3236,44 +3216,9 @@
         "screen": "15.3\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-essential-15-3-gaming-laptop-intel-core-5-205h-8gb-ddr5-ram-512gb-ssd-nvidia-geforce-rtx-3050-windows-11-home-luna-grey/20355858"
-    },
-    "20355861": {
-      "availabilityText": "",
-      "brand": "MSI",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-05T00:52:32.905Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20355/20355861.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - MSI Thin 15 15.6\" 144Hz Gaming Laptop - Intel Core i7-13620H - 16GB DDR4 - 512GB SSD - RTX 3050 - Windows 11 - Cosmos Grey",
-      "price": 1119.95,
-      "priceHistory": [
-        {
-          "p": 1119.95,
-          "t": "2026-12-05T00:52:32.905Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1299.95,
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "20355861",
-      "specs": {
-        "refresh": "144 Hz",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-thin-15-15-6-144hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr4-512gb-ssd-rtx-3050-windows-11-cosmos-grey/20355861"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-06T04:04:05.403Z"
+  "updatedAt": "2026-12-06T13:14:59.861Z"
 }
