@@ -386,6 +386,18 @@
       "sku": "19327466",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-v16-16-gaming-laptop-matte-black-intel-core-i7-240h-16gb-ram-1tb-ssd-geforce-rtx-4050-windows-11/19327466"
     },
+    "19333765": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-11-17T18:46:46.998Z",
+      "goneAt": "2026-12-06T21:18:23.386Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19333/19333765.jpeg",
+      "name": "Refurbished(Excellent) MSI Official Authorized Refurbished Codex R Gaming PC, Intel Core i5-12400F, GeForce RTX 4060Ti, 16GB DDR5, 1TB SSD, RGB Fan, Windows 11 H, Keyboard + Mouse",
+      "price": 1499.99,
+      "regularPrice": 2359.99,
+      "sku": "19333765",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-official-authorized-refurbished-codex-r-gaming-pc-intel-core-i5-12400f-geforce-rtx-4060ti-16gb-ddr5-1tb-ssd-rgb-fan-windows-11-h-keyboard-mouse/19333765"
+    },
     "19336425": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1021,18 +1033,6 @@
       "regularPrice": 2999.99,
       "sku": "19964307",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-dell-16-in-large-touchscreen-gaming-on-amd-ryzen-7-250-w-amd-radeon-780m-32gb-ram-2tb-ssd-high-end-38-tops-for-ai-black/19964307"
-    },
-    "19965092": {
-      "brand": "Dell",
-      "condition": "Open Box",
-      "firstSeenAt": "2026-10-29T07:26:59.347Z",
-      "goneAt": "2026-12-04T09:19:04.846Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/199/19965/19965092.png",
-      "name": "Open Box Dell 16-in Large High Performance Touchscreen, Gaming on AMD Ryzen 7 250 w/ AMD Radeon 780M, 32GB RAM, 2TB SSD, High-end 38 TOPS for AI, Black",
-      "price": 1699.97,
-      "regularPrice": 3099,
-      "sku": "19965092",
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-dell-16-in-large-high-performance-touchscreen-gaming-on-amd-ryzen-7-250-w-amd-radeon-780m-32gb-ram-2tb-ssd-high-end-38-tops-for-ai-black/19965092"
     },
     "20014485": {
       "brand": "ASUS",
@@ -1837,43 +1837,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f17-17-3-144hz-gaming-laptop-intel-core-5-210h-16gb-ddr5-1tb-ssd-rtx-4050-windows-11-home-mecha-grey/19319566"
     },
-    "19333765": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-17T18:46:46.998Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19333/19333765.jpeg",
-      "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished(Excellent) MSI Official Authorized Refurbished Codex R Gaming PC, Intel Core i5-12400F, GeForce RTX 4060Ti, 16GB DDR5, 1TB SSD, RGB Fan, Windows 11 H, Keyboard + Mouse",
-      "price": 1499.99,
-      "priceHistory": [
-        {
-          "p": 1519.99,
-          "t": "2026-11-17T18:46:46.998Z"
-        },
-        {
-          "p": 1499.99,
-          "t": "2026-12-03T17:44:12.006Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2359.99,
-      "saleEndDate": "2026-12-16T06:59:59.000Z",
-      "seller": "Tech Nation",
-      "sku": "19333765",
-      "specs": {},
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-official-authorized-refurbished-codex-r-gaming-pc-intel-core-i5-12400f-geforce-rtx-4060ti-16gb-ddr5-1tb-ssd-rgb-fan-windows-11-h-keyboard-mouse/19333765"
-    },
     "19416226": {
       "availabilityText": "",
       "brand": "HP",
@@ -2540,6 +2503,39 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-thin-15-6-gaming-laptop-intel-core-5-210h-4-8ghz-rtx-3050-1tb-nvme-ssd-32gb-ram-win-11/19955449"
     },
+    "19965092": {
+      "availabilityText": "",
+      "brand": "Dell",
+      "buyable": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-10-29T07:26:59.347Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/199/19965/19965092.png",
+      "missCount": 0,
+      "model": null,
+      "name": "Open Box Dell 16-in Large High Performance Touchscreen, Gaming on AMD Ryzen 7 250 w/ AMD Radeon 780M, 32GB RAM, 2TB SSD, High-end 38 TOPS for AI, Black",
+      "price": 1699.97,
+      "priceHistory": [
+        {
+          "p": 1699.97,
+          "t": "2026-12-06T21:18:23.386Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 3099,
+      "relistedAt": "2026-12-06T21:18:23.386Z",
+      "saleEndDate": null,
+      "seller": "Circle Tech",
+      "sku": "19965092",
+      "specs": {},
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-dell-16-in-large-high-performance-touchscreen-gaming-on-amd-ryzen-7-250-w-amd-radeon-780m-32gb-ram-2tb-ssd-high-end-38-tops-for-ai-black/19965092"
+    },
     "20014487": {
       "availabilityText": "",
       "brand": "HP",
@@ -2736,11 +2732,11 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20171/20171454.jpeg",
-      "lastPriceChangeAt": "2026-12-06T04:04:05.403Z",
+      "lastPriceChangeAt": "2026-12-06T21:18:23.386Z",
       "missCount": 0,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/16GB RAM/1TB SSD/GeForce RTX 5050/Windows 11 Home)",
-      "price": 1729.99,
+      "price": 1759.99,
       "priceHistory": [
         {
           "p": 1899.99,
@@ -2773,14 +2769,18 @@
         {
           "p": 1729.99,
           "t": "2026-12-06T04:04:05.403Z"
+        },
+        {
+          "p": 1759.99,
+          "t": "2026-12-06T21:18:23.386Z"
         }
       ],
       "rating": null,
       "ratingCount": 0,
-      "regularPrice": 2699.99,
+      "regularPrice": 1799.99,
       "relistedAt": "2026-11-24T16:15:06.589Z",
-      "saleEndDate": "2027-01-01T06:59:59.000Z",
-      "seller": "Unicore Wholesale Com",
+      "saleEndDate": null,
+      "seller": "PRO OB",
       "sku": "20171454",
       "specs": {
         "cpu": "AMD Ryzen 7 260",
@@ -2805,7 +2805,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20171/20171461.jpeg",
       "lastPriceChangeAt": "2026-12-03T17:44:12.006Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - HP Victus 15.6\" 144Hz Gaming Laptop PC - AMD Ryzen 5 8645HS - 8GB DDR5 RAM - 512GB SSD - GeForce RTX 2050 - Windows 11 Home - Mica Silver",
       "price": 879.99,
@@ -3216,9 +3216,43 @@
         "screen": "15.3\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-essential-15-3-gaming-laptop-intel-core-5-205h-8gb-ddr5-ram-512gb-ssd-nvidia-geforce-rtx-3050-windows-11-home-luna-grey/20355858"
+    },
+    "20405396": {
+      "availabilityText": "",
+      "brand": null,
+      "buyable": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-06T21:18:23.386Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20405/20405396.jpeg",
+      "missCount": 0,
+      "model": null,
+      "name": "(Refurbished Excellent) Lenovo ThinkPad P15v Gen 3 15.6\" FHD Gaming Laptop, Intel i7-12800H up to 4.8GHz, NVIDIA T1200 4GB GDDR6, 32GB DDR5 RAM, 512GB SSD, Backlit Keys, Win 11 Pro",
+      "price": 999.99,
+      "priceHistory": [
+        {
+          "p": 999.99,
+          "t": "2026-12-06T21:18:23.386Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 2499.99,
+      "saleEndDate": null,
+      "seller": "Circle Tech",
+      "sku": "20405396",
+      "specs": {
+        "screen": "15.6\""
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-thinkpad-p15v-gen-3-15-6-fhd-gaming-laptop-intel-i7-12800h-up-to-4-8ghz-nvidia-t1200-4gb-gddr6-32gb-ddr5-ram-512gb-ssd-backlit-keys-win-11-pro/20405396"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-06T13:14:59.861Z"
+  "updatedAt": "2026-12-06T21:18:23.386Z"
 }
