@@ -1238,18 +1238,6 @@
       "sku": "20200947",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-alienware-15-gaming-laptop-black-intel-core-5-210h-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050/20200947"
     },
-    "20200951": {
-      "brand": "ASUS",
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-09T20:01:34.653Z",
-      "goneAt": "2026-12-05T08:31:37.175Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20200/20200951.jpg",
-      "name": "Open Box - ASUS TUF Gaming F16 16\" Gaming Laptop - Mecha Grey (Intel Core 5 205H/16GB RAM/512GB SSD/GeForce RTX 3050)",
-      "price": 1259.99,
-      "regularPrice": 1259.99,
-      "sku": "20200951",
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-mecha-grey-intel-core-5-205h-16gb-ram-512gb-ssd-geforce-rtx-3050/20200951"
-    },
     "20200962": {
       "brand": "MSI",
       "condition": "Open Box",
@@ -1614,7 +1602,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/158/15820/15820347.png",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - Dell Gaming G15 5510, 15.6\" FHD Non-Touch Laptop, Core i7-10870H, 16GB DDR4 RAM, 512GB SSD,GeForce RTX 3060 6GB GDDR6, Grey, Certified",
       "price": 1055,
@@ -1923,7 +1911,7 @@
       "rating": 5,
       "ratingCount": 1,
       "regularPrice": 1529.99,
-      "saleEndDate": null,
+      "saleEndDate": "2026-12-08T07:00:00.000Z",
       "seller": null,
       "sku": "19446923",
       "specs": {
@@ -2012,7 +2000,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/194/19458/19458354.jpg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - Acer Predator Helios Neo 16\" Gaming Laptop - Intel Core Ultra 9 275HX - 16GB DDR5 - 1TB SSD - RTX 5060 - Windows 11 - Black",
       "price": 1759.99,
@@ -2584,7 +2572,7 @@
       "ratingCount": 0,
       "regularPrice": 899.99,
       "relistedAt": "2026-12-04T18:08:02.380Z",
-      "saleEndDate": null,
+      "saleEndDate": "2026-12-08T07:00:00.000Z",
       "seller": null,
       "sku": "20014487",
       "specs": {
@@ -2606,7 +2594,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/200/20085/20085868.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - MSI CYBORG 15 A13VF 15.6\"GAMING LAPTOP Intel Core i7 13620H 16 GB DDR5 RTX 4060 1TB SSD",
       "price": 1699.99,
@@ -2653,7 +2641,7 @@
       "rating": null,
       "ratingCount": 0,
       "regularPrice": 1889.95,
-      "saleEndDate": null,
+      "saleEndDate": "2026-12-08T07:00:00.000Z",
       "seller": null,
       "sku": "20122715",
       "specs": {
@@ -2678,7 +2666,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20140/20140331.jpg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Luna Grey",
       "price": 1439.99,
@@ -2714,7 +2702,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20157/20157166.jpg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - ASUS TUF Gaming A16 16\" Gaming Laptop - Jaeger Grey (AMD Ryzen 7 260/16GB RAM/512GB SSD/GeForce RTX 5050/Windows 11)",
       "price": 1349.95,
@@ -2956,7 +2944,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20199/20199724.png",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) -msi Thin 15.6\" FHD 144Hz Gaming Laptop, Intel Core i7-13620H, NVIDIA GeForce RTX 4050, 1TB SSD, 16GB DDR4, Backlit Keyboard, HD Camera, Win 11 Pro, Gray",
       "price": 1599,
@@ -2978,6 +2966,45 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-15-6-fhd-144hz-gaming-laptop-intel-core-i7-13620h-nvidia-geforce-rtx-4050-1tb-ssd-16gb-ddr4-backlit-keyboard-hd-camera-win-11-pro-gray/20199724"
+    },
+    "20200951": {
+      "availabilityText": "",
+      "brand": "ASUS",
+      "buyable": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-09T20:01:34.653Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": false,
+        "onlineOnly": false,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20200/20200951.jpg",
+      "missCount": 0,
+      "model": null,
+      "name": "Open Box - ASUS TUF Gaming F16 16\" Gaming Laptop - Mecha Grey (Intel Core 5 205H/16GB RAM/512GB SSD/GeForce RTX 3050)",
+      "price": 1259.99,
+      "priceHistory": [
+        {
+          "p": 1259.99,
+          "t": "2026-12-08T01:50:38.804Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1259.99,
+      "relistedAt": "2026-12-08T01:50:38.804Z",
+      "saleEndDate": null,
+      "seller": null,
+      "sku": "20200951",
+      "specs": {
+        "cpu": "Intel Core 5 205H",
+        "gpu": "GeForce RTX 3050",
+        "ram": "16GB RAM",
+        "screen": "16\"",
+        "storage": "512GB SSD"
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-mecha-grey-intel-core-5-205h-16gb-ram-512gb-ssd-geforce-rtx-3050/20200951"
     },
     "20206831": {
       "availabilityText": "",
@@ -3071,7 +3098,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20288/20288554.jpg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - HyperX OMEN 16 16\" 165Hz Gaming Laptop - AMD Ryzen 9 8940HX - 16GB DDR5 RAM - 512GB SSD - GeForce RTX 5070",
       "price": 1799.99,
@@ -3238,5 +3265,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-07T12:05:21.378Z"
+  "updatedAt": "2026-12-08T01:50:38.804Z"
 }
