@@ -1214,6 +1214,18 @@
       "sku": "20171631",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-thin-15-15-6-144hz-gaming-laptop-intel-core-i5-13420h-16gb-ddr4-512gb-ssd-rtx-3050-windows-11-home-black/20171631"
     },
+    "20183818": {
+      "brand": "Alienware",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-05T22:17:10.002Z",
+      "goneAt": "2026-12-13T02:35:20.843Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20183/20183818.jpg",
+      "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 5 220/16GB RAM/512GB SSD/GeForce RTX 4050/Windows 11 Home)",
+      "price": 1214.99,
+      "regularPrice": 1439.99,
+      "sku": "20183818",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-alienware-15-3-gaming-laptop-black-amd-ryzen-5-220-16gb-ram-512gb-ssd-geforce-rtx-4050-windows-11-home/20183818"
+    },
     "20198424": {
       "brand": "ASUS",
       "condition": "Open Box",
@@ -2294,7 +2306,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19496/19496320.jpeg",
       "lastPriceChangeAt": "2026-12-12T10:58:51.951Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - ASUS V16 16\" Gaming Laptop - Black (Intel Core 5 210H/16GB RAM/1TB SSD/GeForce RTX 5050 /Windows 11 Home)",
       "price": 1409.97,
@@ -2855,7 +2867,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20171/20171461.jpeg",
       "lastPriceChangeAt": "2026-12-12T10:58:51.951Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - HP Victus 15.6\" 144Hz Gaming Laptop PC - AMD Ryzen 5 8645HS - 8GB DDR5 RAM - 512GB SSD - GeForce RTX 2050 - Windows 11 Home - Mica Silver",
       "price": 884.97,
@@ -2881,45 +2893,6 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-hp-victus-15-6-144hz-gaming-laptop-pc-amd-ryzen-5-8645hs-8gb-ddr5-ram-512gb-ssd-geforce-rtx-2050-windows-11-home-mica-silver/20171461"
-    },
-    "20183818": {
-      "availabilityText": "",
-      "brand": "Alienware",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-05T22:17:10.002Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": false,
-        "onlineOnly": false,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20183/20183818.jpg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 5 220/16GB RAM/512GB SSD/GeForce RTX 4050/Windows 11 Home)",
-      "price": 1214.99,
-      "priceHistory": [
-        {
-          "p": 1214.99,
-          "t": "2026-12-09T22:59:21.934Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1439.99,
-      "relistedAt": "2026-12-09T22:59:21.934Z",
-      "saleEndDate": "2026-12-11T07:00:00.000Z",
-      "seller": null,
-      "sku": "20183818",
-      "specs": {
-        "cpu": "AMD Ryzen 5 220",
-        "gpu": "GeForce RTX 4050",
-        "ram": "16GB RAM",
-        "screen": "15.3\"",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-alienware-15-3-gaming-laptop-black-amd-ryzen-5-220-16gb-ram-512gb-ssd-geforce-rtx-4050-windows-11-home/20183818"
     },
     "20183822": {
       "availabilityText": "",
@@ -3068,7 +3041,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20206/20206826.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Windows 11 Home - Luna Grey",
       "price": 1404.99,
@@ -3415,5 +3388,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-12T10:58:51.951Z"
+  "updatedAt": "2026-12-13T02:35:20.843Z"
 }
