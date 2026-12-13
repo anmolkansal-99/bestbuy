@@ -1310,6 +1310,18 @@
       "sku": "20200967",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-thin-15-15-6-144hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr4-512gb-ssd-rtx-3050-cosmos-grey/20200967"
     },
+    "20206826": {
+      "brand": "Lenovo",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-03T21:10:32.371Z",
+      "goneAt": "2026-12-13T16:35:56.091Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20206/20206826.jpeg",
+      "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Windows 11 Home - Luna Grey",
+      "price": 1404.99,
+      "regularPrice": 1699.99,
+      "sku": "20206826",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5050-windows-11-home-luna-grey/20206826"
+    },
     "20206828": {
       "brand": "ASUS",
       "condition": "Open Box",
@@ -1873,6 +1885,43 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-w-1-year-warranty-acer-nitro-v-15-15-6-144hz-gaming-laptop-amd-ryzen-7-7735hs-16gb-ddr5-512gb-ssd-rtx-3050-windows-11-home-shale-black/18585639"
     },
+    "19180203": {
+      "availabilityText": "",
+      "brand": null,
+      "buyable": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-13T16:35:56.091Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/191/19180/19180203.jpeg",
+      "missCount": 0,
+      "model": null,
+      "name": "Refurbished (Excellent) - Lenovo Legion 7i Gen 9 16\" Gaming Laptop - Glacier White (Intel® Core™ i9-14900HX/1TB SSD/16GB RAM/Windows 11 Pro)",
+      "price": 1399.99,
+      "priceHistory": [
+        {
+          "p": 1399.99,
+          "t": "2026-12-13T16:35:56.091Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1549.99,
+      "saleEndDate": null,
+      "seller": "Wonder Tech",
+      "sku": "19180203",
+      "specs": {
+        "cpu": "Intel® Core™ i9-14900HX",
+        "ram": "16GB RAM",
+        "screen": "16\"",
+        "storage": "1TB SSD"
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-7i-gen-9-16-gaming-laptop-glacier-white-intel-core-i9-14900hx-1tb-ssd-16gb-ram-windows-11-pro/19180203"
+    },
     "19319566": {
       "availabilityText": "",
       "brand": "ASUS",
@@ -2306,7 +2355,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19496/19496320.jpeg",
       "lastPriceChangeAt": "2026-12-12T10:58:51.951Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - ASUS V16 16\" Gaming Laptop - Black (Intel Core 5 210H/16GB RAM/1TB SSD/GeForce RTX 5050 /Windows 11 Home)",
       "price": 1409.97,
@@ -2867,7 +2916,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20171/20171461.jpeg",
       "lastPriceChangeAt": "2026-12-12T10:58:51.951Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - HP Victus 15.6\" 144Hz Gaming Laptop PC - AMD Ryzen 5 8645HS - 8GB DDR5 RAM - 512GB SSD - GeForce RTX 2050 - Windows 11 Home - Mica Silver",
       "price": 884.97,
@@ -2917,8 +2966,8 @@
           "t": "2026-11-05T22:17:10.002Z"
         }
       ],
-      "rating": 3,
-      "ratingCount": 1,
+      "rating": 4,
+      "ratingCount": 2,
       "regularPrice": 1709.99,
       "saleEndDate": null,
       "seller": null,
@@ -3027,42 +3076,6 @@
         "storage": "512GB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-mecha-grey-intel-core-5-205h-16gb-ram-512gb-ssd-geforce-rtx-3050/20200951"
-    },
-    "20206826": {
-      "availabilityText": "",
-      "brand": "Lenovo",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-03T21:10:32.371Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20206/20206826.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Windows 11 Home - Luna Grey",
-      "price": 1404.99,
-      "priceHistory": [
-        {
-          "p": 1404.99,
-          "t": "2026-12-08T23:40:15.418Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1699.99,
-      "relistedAt": "2026-12-08T23:40:15.418Z",
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "20206826",
-      "specs": {
-        "refresh": "144 Hz",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5050-windows-11-home-luna-grey/20206826"
     },
     "20206831": {
       "availabilityText": "",
@@ -3388,5 +3401,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-13T02:35:20.843Z"
+  "updatedAt": "2026-12-13T16:35:56.091Z"
 }
