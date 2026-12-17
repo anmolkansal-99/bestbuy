@@ -698,6 +698,18 @@
       "sku": "19496321",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-6-gaming-laptop-black-intel-core-i7-13620h-16gb-ram-1tb-ssd-rtx-5060-windows-11/19496321"
     },
+    "19496324": {
+      "brand": "Lenovo",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-15T22:13:21.420Z",
+      "goneAt": "2026-12-17T14:12:11.698Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19496/19496324.jpeg",
+      "name": "Open Box - Lenovo Legion 7i 16\" Gaming Laptop - Glacier White (Intel Core Ultra 7 - 255HX/32GB RAM/1TB SSD/RTX 5060)",
+      "price": 1919.97,
+      "regularPrice": 2299.97,
+      "sku": "19496324",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-legion-7i-16-gaming-laptop-glacier-white-intel-core-ultra-7-255hx-32gb-ram-1tb-ssd-rtx-5060/19496324"
+    },
     "19504164": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -794,6 +806,18 @@
       "sku": "19612830",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-18-gaming-laptop-eclipse-grey-intel-core-ultra-9-275hx-32gb-ram-1tb-ssd-rtx-5060-win-11-home/19612830"
     },
+    "19613181": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-10-29T16:33:03.024Z",
+      "goneAt": "2026-12-17T14:12:11.698Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19613/19613181.jpeg",
+      "name": "Refurbished (Excellent) - ASUS V16 16\" Gaming Laptop (Intel Core 5 210H/16GB RAM/1TB SSD/GeForce RTX 5050)",
+      "price": 1339.97,
+      "regularPrice": 1594.97,
+      "sku": "19613181",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-v16-16-gaming-laptop-intel-core-5-210h-16gb-ram-1tb-ssd-geforce-rtx-5050/19613181"
+    },
     "19613187": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -817,6 +841,18 @@
       "regularPrice": 1099.95,
       "sku": "19613189",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-f16-16-gaming-laptop-intel-core-5-210h-16gb-ram-512gb-ssd-geforce-rtx-3050/19613189"
+    },
+    "19613661": {
+      "brand": "ASUS",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-03T21:10:32.371Z",
+      "goneAt": "2026-12-17T14:12:11.698Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19613/19613661.jpeg",
+      "name": "Open Box - ASUS TUF Gaming A16 16\" Gaming Laptop - Mecha Grey (AMD Ryzen 7 7445HS/16GB RAM/512GB SSD/RTX 4050)",
+      "price": 1279.97,
+      "regularPrice": 1449.97,
+      "sku": "19613661",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-a16-16-gaming-laptop-mecha-grey-amd-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050/19613661"
     },
     "19647172": {
       "brand": "Lenovo",
@@ -2299,44 +2335,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-f16-16-165hz-gaming-laptop-intel-core-i7-14650hx-16gb-ddr5-1tb-ssd-geforce-rtx-5060-win11-home-jaeger-grey/19495851"
     },
-    "19496324": {
-      "availabilityText": "",
-      "brand": "Lenovo",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-15T22:13:21.420Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19496/19496324.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Lenovo Legion 7i 16\" Gaming Laptop - Glacier White (Intel Core Ultra 7 - 255HX/32GB RAM/1TB SSD/RTX 5060)",
-      "price": 1919.97,
-      "priceHistory": [
-        {
-          "p": 1919.97,
-          "t": "2026-12-15T22:13:21.420Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2299.97,
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "19496324",
-      "specs": {
-        "cpu": "Intel Core Ultra 7 - 255HX",
-        "gpu": "RTX 5060",
-        "ram": "32GB RAM",
-        "screen": "16\"",
-        "storage": "1TB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-legion-7i-16-gaming-laptop-glacier-white-intel-core-ultra-7-255hx-32gb-ram-1tb-ssd-rtx-5060/19496324"
-    },
     "19505976": {
       "availabilityText": "",
       "brand": "ASUS",
@@ -2464,45 +2462,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-15-15-6-gaming-laptop-cosmos-grey-intel-core-i7-13620h-512gb-16gb-ram-geforce-rtx-4060/19513055"
     },
-    "19613181": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-10-29T16:33:03.024Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19613/19613181.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) - ASUS V16 16\" Gaming Laptop (Intel Core 5 210H/16GB RAM/1TB SSD/GeForce RTX 5050)",
-      "price": 1339.97,
-      "priceHistory": [
-        {
-          "p": 1339.97,
-          "t": "2026-12-15T22:13:21.420Z"
-        }
-      ],
-      "rating": 5,
-      "ratingCount": 1,
-      "regularPrice": 1594.97,
-      "relistedAt": "2026-12-15T22:13:21.420Z",
-      "saleEndDate": null,
-      "seller": "Tech Outlet Center",
-      "sku": "19613181",
-      "specs": {
-        "cpu": "Intel Core 5 210H",
-        "gpu": "GeForce RTX 5050",
-        "ram": "16GB RAM",
-        "screen": "16\"",
-        "storage": "1TB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-v16-16-gaming-laptop-intel-core-5-210h-16gb-ram-1tb-ssd-geforce-rtx-5050/19613181"
-    },
     "19613186": {
       "availabilityText": "",
       "brand": null,
@@ -2549,45 +2508,6 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-15-15-6-gaming-laptop-cosmos-grey-intel-ci7-13620h-512gb-16gb-ram-geforce-rtx-4050/19613186"
-    },
-    "19613661": {
-      "availabilityText": "",
-      "brand": "ASUS",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-03T21:10:32.371Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19613/19613661.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - ASUS TUF Gaming A16 16\" Gaming Laptop - Mecha Grey (AMD Ryzen 7 7445HS/16GB RAM/512GB SSD/RTX 4050)",
-      "price": 1279.97,
-      "priceHistory": [
-        {
-          "p": 1279.97,
-          "t": "2026-12-15T22:13:21.420Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1449.97,
-      "relistedAt": "2026-12-15T22:13:21.420Z",
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "19613661",
-      "specs": {
-        "cpu": "AMD Ryzen 7 7445HS",
-        "gpu": "RTX 4050",
-        "ram": "16GB RAM",
-        "screen": "16\"",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-a16-16-gaming-laptop-mecha-grey-amd-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050/19613661"
     },
     "19614883": {
       "availabilityText": "",
@@ -3286,7 +3206,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20395/20395261.jpeg",
       "lastPriceChangeAt": "2026-12-12T10:58:51.951Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Acer Nitro V 15 15.6\" 165Hz Gaming Laptop - AMD R7 7735HS - 16GB RAM - 512GB SSD - RTX3050 - Windows 11 - Black",
       "price": 1174.99,
@@ -3353,5 +3273,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-17T07:04:39.793Z"
+  "updatedAt": "2026-12-17T14:12:11.698Z"
 }
