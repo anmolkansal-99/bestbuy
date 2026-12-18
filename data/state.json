@@ -974,6 +974,18 @@
       "sku": "20129662",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-strix-g16-16-165hz-gaming-laptop-intel-core-ultra-7-255hx-16gb-ddr5-512gb-ssd-rtx-5060-windows-11-eclipse-grey/20129662"
     },
+    "20140331": {
+      "brand": "Lenovo",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-05T22:17:10.002Z",
+      "goneAt": "2026-12-18T01:45:43.939Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20140/20140331.jpg",
+      "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Luna Grey",
+      "price": 1439.99,
+      "regularPrice": 1439.99,
+      "sku": "20140331",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5050-luna-grey/20140331"
+    },
     "20147408": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1522,7 +1534,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/172/17291/17291517.jpeg",
       "lastPriceChangeAt": "2026-12-16T19:40:44.100Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Acer 15.6\" Nitro (Intel I5-12450H/8Gb RAM/512Gb SSD/Nvidia RTX3050/Win11) - Open Box w/ 1 Year Warranty",
       "price": 1150,
@@ -1758,7 +1770,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19327/19327466.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - ASUS V16 16\" Gaming Laptop - Matte Black (Intel Core i7 240H/16GB RAM/1TB SSD/GeForce RTX 4050/Windows 11)",
       "price": 1189.97,
@@ -1947,7 +1959,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19387/19387806.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - HP Victus 15.6\" Gaming Laptop - Mica Silver (Intel Core i5-13420H/16GB RAM/512GB SSD/RTX 3050)",
       "price": 744.97,
@@ -2540,7 +2552,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19496/19496324.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Lenovo Legion 7i 16\" Gaming Laptop - Glacier White (Intel Core Ultra 7 - 255HX/32GB RAM/1TB SSD/RTX 5060)",
       "price": 1919.97,
@@ -2830,7 +2842,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19679/19679741.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Acer Nitro V 15.6\" Gaming Laptop - Black (Intel Core i7-13620H/16GB RAM/512GB SSD/RTX 5050/Windows 11)",
       "price": 1079.97,
@@ -3175,42 +3187,6 @@
         "storage": "512GB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-jaeger-grey-intel-core-i7-14650hx-16gb-ram-512gb-ssd-geforce-rtx-5060-win11/20122715"
-    },
-    "20140331": {
-      "availabilityText": "",
-      "brand": "Lenovo",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-05T22:17:10.002Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": false,
-        "onlineOnly": false,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20140/20140331.jpg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Luna Grey",
-      "price": 1439.99,
-      "priceHistory": [
-        {
-          "p": 1439.99,
-          "t": "2026-12-16T19:40:44.100Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1439.99,
-      "relistedAt": "2026-12-16T19:40:44.100Z",
-      "saleEndDate": null,
-      "seller": null,
-      "sku": "20140331",
-      "specs": {
-        "refresh": "144 Hz",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5050-luna-grey/20140331"
     },
     "20157166": {
       "availabilityText": "",
@@ -3926,7 +3902,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20435/20435837.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Acer Nitro V 15 15.6\" 165Hz Gaming Laptop - Intel Core i7-13620H - 16GB RAM - 1TB SSD - GeForce RTX 5060 - Win11 - Black",
       "price": 1409.99,
@@ -3986,5 +3962,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-17T22:40:58.923Z"
+  "updatedAt": "2026-12-18T01:45:43.939Z"
 }
