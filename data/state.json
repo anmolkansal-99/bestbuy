@@ -1262,6 +1262,18 @@
       "sku": "20226395",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-a16-16-165hz-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-512gb-ssd-geforce-rtx-5060-windows-11-jaeger-grey/20226395"
     },
+    "20226478": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-18T22:23:25.780Z",
+      "goneAt": "2026-12-19T12:45:24.814Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20226/20226478.jpeg",
+      "name": "Refurbished (Excellent) - Lenovo Legion 5i 15.3\" 165Hz HDR Gaming Laptop - Intel Core Ultra 7 251HX - 32GB DDR5 - 1TB SSD - RTX 5060 - Windows 11 Home - Eclipse Black",
+      "price": 1739.97,
+      "regularPrice": 2079.97,
+      "sku": "20226478",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-5i-15-3-165hz-hdr-gaming-laptop-intel-core-ultra-7-251hx-32gb-ddr5-1tb-ssd-rtx-5060-windows-11-home-eclipse-black/20226478"
+    },
     "20246000": {
       "brand": "MSI",
       "condition": "Open Box",
@@ -3551,41 +3563,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-165hz-gaming-laptop-intel-core-ultra-7-255hx-16gb-ddr5-512gb-ssd-rtx-5060-windows-11-eclipse-grey/20209700"
     },
-    "20226478": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-12-18T22:23:25.780Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20226/20226478.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) - Lenovo Legion 5i 15.3\" 165Hz HDR Gaming Laptop - Intel Core Ultra 7 251HX - 32GB DDR5 - 1TB SSD - RTX 5060 - Windows 11 Home - Eclipse Black",
-      "price": 1739.97,
-      "priceHistory": [
-        {
-          "p": 1739.97,
-          "t": "2026-12-18T22:23:25.780Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2079.97,
-      "saleEndDate": null,
-      "seller": "Tech Outlet Center",
-      "sku": "20226478",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "15.3\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-5i-15-3-165hz-hdr-gaming-laptop-intel-core-ultra-7-251hx-32gb-ddr5-1tb-ssd-rtx-5060-windows-11-home-eclipse-black/20226478"
-    },
     "20229766": {
       "availabilityText": "",
       "brand": "Alienware",
@@ -3957,9 +3934,43 @@
         "storage": "512GB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-gaming-v16-16-inch-wuxga-144hz-laptop-matte-black-core-7-240h-16gb-512gb-ssd-rtx-3050-6gb/20443168"
+    },
+    "20443680": {
+      "availabilityText": "",
+      "brand": null,
+      "buyable": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-19T12:45:24.814Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443680.jpeg",
+      "missCount": 0,
+      "model": null,
+      "name": "Refurbished(Excellent) - Lenovo Legion Slim 5 16\" WQXGA - AMD Ryzen 7 7735HS Processor - 16GB- 1TB SSD - GeForce RTX 4070 Max Q 8GB - Win 11",
+      "price": 1397.89,
+      "priceHistory": [
+        {
+          "p": 1397.89,
+          "t": "2026-12-19T12:45:24.814Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 2000,
+      "saleEndDate": "2026-12-22T06:59:59.000Z",
+      "seller": "TechReset",
+      "sku": "20443680",
+      "specs": {
+        "screen": "16\""
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-slim-5-16-wqxga-amd-ryzen-7-7735hs-processor-16gb-1tb-ssd-geforce-rtx-4070-max-q-8gb-win-11/20443680"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-19T06:39:53.845Z"
+  "updatedAt": "2026-12-19T12:45:24.814Z"
 }
