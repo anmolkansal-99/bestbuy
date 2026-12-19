@@ -1943,7 +1943,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19416/19416226.jpeg",
       "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - HP OMEN MAX 16 16\" Gaming Laptop - Shadow Black (Intel Core Ultra 7 255HX/16GB RAM/1TB SSD/GeForce RTX 5060)",
       "price": 1569.97,
@@ -2046,6 +2046,41 @@
         "storage": "1TB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-legion-7i-16-gaming-laptop-glacier-white-intel-core-ultra-9-275hx-32gb-ram-1tb-ssd-rtx-5070/19430020"
+    },
+    "19442194": {
+      "availabilityText": "",
+      "brand": null,
+      "buyable": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-19T20:19:59.906Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19442/19442194.jpeg",
+      "missCount": 0,
+      "model": null,
+      "name": "Refurbished(Excellent) ASUS TUF A15 Gaming Laptop, 15.6” 144Hz FHD Display, AMD Ryzen 5 7535HS , Nvidia GeForce RTX 2050, 8GB RAM, 512GB SSD, Wi-Fi 6, Wind 11 Home, Backlit",
+      "price": 1089.99,
+      "priceHistory": [
+        {
+          "p": 1089.99,
+          "t": "2026-12-19T20:19:59.906Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1499.99,
+      "saleEndDate": "2027-01-01T06:59:59.000Z",
+      "seller": "Canada Outlet",
+      "sku": "19442194",
+      "specs": {
+        "refresh": "144 Hz",
+        "screen": "15.6\""
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-a15-gaming-laptop-15-6-144hz-fhd-display-amd-ryzen-5-7535hs-nvidia-geforce-rtx-2050-8gb-ram-512gb-ssd-wi-fi-6-wind-11-home-backlit/19442194"
     },
     "19446923": {
       "availabilityText": "",
@@ -2628,7 +2663,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/195/19517/19517974.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - HP OMEN MAX 16 16\" Gaming Laptop - Shadow Black (Intel Core Ultra 7 255HX/32GB RAM/1TB SSD/GeForce RTX 5070)",
       "price": 1674.97,
@@ -3936,7 +3971,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443680.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished(Excellent) - Lenovo Legion Slim 5 16\" WQXGA - AMD Ryzen 7 7735HS Processor - 16GB- 1TB SSD - GeForce RTX 4070 Max Q 8GB - Win 11",
       "price": 1397.89,
@@ -3960,5 +3995,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-19T17:18:52.629Z"
+  "updatedAt": "2026-12-19T20:19:59.906Z"
 }
