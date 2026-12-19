@@ -518,18 +518,6 @@
       "sku": "19442826",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-17-ai-17-3-144hz-gaming-laptop-amd-ryzen-ai-5-340-16gb-ddr5-512gb-ssd-rtx-4050-windows-11-black-w-1-year-warranty/19442826"
     },
-    "19446974": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-03T21:10:32.371Z",
-      "goneAt": "2026-11-04T15:43:57.364Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19446/19446974.jpeg",
-      "name": "Refurbished (Excellent) - Alienware 16 Aurora 16\" Gaming Laptop - Blue (Intel Core 7 240H Series 2/32GB RAM/1TB SSD/GeForce RTX 5060/Win11)",
-      "price": 1459.95,
-      "regularPrice": 2149.95,
-      "sku": "19446974",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-alienware-16-aurora-16-gaming-laptop-blue-intel-core-7-240h-series-2-32gb-ram-1tb-ssd-geforce-rtx-5060-win11/19446974"
-    },
     "19446977": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -2640,7 +2628,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/195/19517/19517974.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - HP OMEN MAX 16 16\" Gaming Laptop - Shadow Black (Intel Core Ultra 7 255HX/32GB RAM/1TB SSD/GeForce RTX 5070)",
       "price": 1674.97,
@@ -3972,5 +3960,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-19T12:45:24.814Z"
+  "updatedAt": "2026-12-19T17:18:52.629Z"
 }
