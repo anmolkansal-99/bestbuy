@@ -470,6 +470,18 @@
       "sku": "19410380",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-hp-16-144hz-gaming-laptop-intel-core-7-240h-16gb-ddr5-1tb-ssd-geforce-rtx-5060-windows-11-home-shadow-black/19410380"
     },
+    "19416226": {
+      "brand": "HP",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-01T19:57:56.910Z",
+      "goneAt": "2026-12-20T01:53:11.902Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19416/19416226.jpeg",
+      "name": "Open Box - HP OMEN MAX 16 16\" Gaming Laptop - Shadow Black (Intel Core Ultra 7 255HX/16GB RAM/1TB SSD/GeForce RTX 5060)",
+      "price": 1569.97,
+      "regularPrice": 1599.97,
+      "sku": "19416226",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-hp-omen-max-16-16-gaming-laptop-shadow-black-intel-core-ultra-7-255hx-16gb-ram-1tb-ssd-geforce-rtx-5060/19416226"
+    },
     "19416592": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -901,18 +913,6 @@
       "regularPrice": 1679,
       "sku": "19825458",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-a16-16-wuxga-144hz-gaming-laptop-amd-ryzen-7-7445hs-nvidia-geforce-rtx-4050-6gb-gddr6-512gb-ssd-16gb-ddr5-backlit-wi-fi-6-win-11-gray/19825458"
-    },
-    "19854182": {
-      "brand": "Acer",
-      "condition": "Open Box",
-      "firstSeenAt": "2026-10-29T21:22:11.629Z",
-      "goneAt": "2026-11-05T01:42:27.061Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/198/19854/19854182.jpeg",
-      "name": "Open Box - Acer Nitro V 16 16\" 180Hz WUXGA Gaming Laptop - Intel Core 7-240H - 16GB DDR5 - 1TB SSD - RTX 5060 - Windows 11 - Black - w/ 1 Year Warranty",
-      "price": 1599,
-      "regularPrice": 1899,
-      "sku": "19854182",
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-16-16-180hz-wuxga-gaming-laptop-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5060-windows-11-black-w-1-year-warranty/19854182"
     },
     "19948428": {
       "brand": "Acer",
@@ -1513,6 +1513,18 @@
       "regularPrice": 2199.99,
       "sku": "20435837",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ram-1tb-ssd-geforce-rtx-5060-win11-black/20435837"
+    },
+    "20443680": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-19T12:45:24.814Z",
+      "goneAt": "2026-12-20T01:53:11.902Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443680.jpeg",
+      "name": "Refurbished(Excellent) - Lenovo Legion Slim 5 16\" WQXGA - AMD Ryzen 7 7735HS Processor - 16GB- 1TB SSD - GeForce RTX 4070 Max Q 8GB - Win 11",
+      "price": 1397.89,
+      "regularPrice": 2000,
+      "sku": "20443680",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-slim-5-16-wqxga-amd-ryzen-7-7735hs-processor-16gb-1tb-ssd-geforce-rtx-4070-max-q-8gb-win-11/20443680"
     }
   },
   "lastHeartbeatAt": "2026-12-08T12:25:30.094Z",
@@ -1940,50 +1952,6 @@
         "screen": "16\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-lite-16-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr5-512gb-ssd-rtx-4050-windows-11-home-w-1-year-warranty/19385816"
-    },
-    "19416226": {
-      "availabilityText": "",
-      "brand": "HP",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-01T19:57:56.910Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19416/19416226.jpeg",
-      "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - HP OMEN MAX 16 16\" Gaming Laptop - Shadow Black (Intel Core Ultra 7 255HX/16GB RAM/1TB SSD/GeForce RTX 5060)",
-      "price": 1569.97,
-      "priceHistory": [
-        {
-          "p": 1939.97,
-          "t": "2026-12-17T18:59:25.448Z"
-        },
-        {
-          "p": 1569.97,
-          "t": "2026-12-18T22:23:25.780Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1599.97,
-      "relistedAt": "2026-12-17T18:59:25.448Z",
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "19416226",
-      "specs": {
-        "cpu": "Intel Core Ultra 7 255HX",
-        "gpu": "GeForce RTX 5060",
-        "ram": "16GB RAM",
-        "screen": "16\"",
-        "storage": "1TB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-hp-omen-max-16-16-gaming-laptop-shadow-black-intel-core-ultra-7-255hx-16gb-ram-1tb-ssd-geforce-rtx-5060/19416226"
     },
     "19430010": {
       "availabilityText": "",
@@ -3758,7 +3726,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20395/20395261.jpeg",
       "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - Acer Nitro V 15 15.6\" 165Hz Gaming Laptop - AMD R7 7735HS - 16GB RAM - 512GB SSD - RTX3050 - Windows 11 - Black",
       "price": 1029.99,
@@ -3931,43 +3899,9 @@
         "storage": "512GB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-gaming-v16-16-inch-wuxga-144hz-laptop-matte-black-core-7-240h-16gb-512gb-ssd-rtx-3050-6gb/20443168"
-    },
-    "20443680": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-12-19T12:45:24.814Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443680.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished(Excellent) - Lenovo Legion Slim 5 16\" WQXGA - AMD Ryzen 7 7735HS Processor - 16GB- 1TB SSD - GeForce RTX 4070 Max Q 8GB - Win 11",
-      "price": 1397.89,
-      "priceHistory": [
-        {
-          "p": 1397.89,
-          "t": "2026-12-19T12:45:24.814Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2000,
-      "saleEndDate": "2026-12-22T06:59:59.000Z",
-      "seller": "TechReset",
-      "sku": "20443680",
-      "specs": {
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-slim-5-16-wqxga-amd-ryzen-7-7735hs-processor-16gb-1tb-ssd-geforce-rtx-4070-max-q-8gb-win-11/20443680"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-19T23:11:16.774Z"
+  "updatedAt": "2026-12-20T01:53:11.902Z"
 }
