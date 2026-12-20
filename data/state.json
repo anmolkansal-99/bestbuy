@@ -1478,6 +1478,18 @@
       "sku": "20355861",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-thin-15-15-6-144hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr4-512gb-ssd-rtx-3050-windows-11-cosmos-grey/20355861"
     },
+    "20395261": {
+      "brand": "Acer",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-11T04:21:11.364Z",
+      "goneAt": "2026-12-20T13:16:00.851Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20395/20395261.jpeg",
+      "name": "Open Box - Acer Nitro V 15 15.6\" 165Hz Gaming Laptop - AMD R7 7735HS - 16GB RAM - 512GB SSD - RTX3050 - Windows 11 - Black",
+      "price": 1029.99,
+      "regularPrice": 1199.99,
+      "sku": "20395261",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-165hz-gaming-laptop-amd-r7-7735hs-16gb-ram-512gb-ssd-rtx3050-windows-11-black/20395261"
+    },
     "20395269": {
       "brand": "ASUS",
       "condition": "Open Box",
@@ -3700,50 +3712,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-essential-15-3-gaming-laptop-intel-core-5-205h-8gb-ddr5-ram-512gb-ssd-nvidia-geforce-rtx-3050-windows-11-home-luna-grey/20350153"
     },
-    "20395261": {
-      "availabilityText": "",
-      "brand": "Acer",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-11T04:21:11.364Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20395/20395261.jpeg",
-      "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Acer Nitro V 15 15.6\" 165Hz Gaming Laptop - AMD R7 7735HS - 16GB RAM - 512GB SSD - RTX3050 - Windows 11 - Black",
-      "price": 1029.99,
-      "priceHistory": [
-        {
-          "p": 1399.99,
-          "t": "2026-12-11T04:21:11.364Z"
-        },
-        {
-          "p": 1174.99,
-          "t": "2026-12-12T10:58:51.951Z"
-        },
-        {
-          "p": 1029.99,
-          "t": "2026-12-18T22:23:25.780Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1199.99,
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "20395261",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-165hz-gaming-laptop-amd-r7-7735hs-16gb-ram-512gb-ssd-rtx3050-windows-11-black/20395261"
-    },
     "20400530": {
       "availabilityText": "",
       "brand": null,
@@ -3961,5 +3929,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-20T07:11:18.752Z"
+  "updatedAt": "2026-12-20T13:16:00.851Z"
 }
