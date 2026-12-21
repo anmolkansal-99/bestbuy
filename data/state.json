@@ -2982,7 +2982,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/199/19965/19965092.png",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box Dell 16-in Large High Performance Touchscreen, Gaming on AMD Ryzen 7 250 w/ AMD Radeon 780M, 32GB RAM, 2TB SSD, High-end 38 TOPS for AI, Black",
       "price": 1699.97,
@@ -3868,20 +3868,25 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443168.png",
+      "lastPriceChangeAt": "2026-12-21T11:08:54.538Z",
       "missCount": 0,
       "model": null,
       "name": "Open Box - ASUS Gaming V16 16-inch WUXGA 144Hz Laptop - Matte Black (Core 7 240H / 16GB / 512GB SSD / RTX 3050 6GB)",
-      "price": 1199.99,
+      "price": 1599.99,
       "priceHistory": [
         {
           "p": 1199.99,
           "t": "2026-12-18T18:34:42.340Z"
+        },
+        {
+          "p": 1599.99,
+          "t": "2026-12-21T11:08:54.538Z"
         }
       ],
       "rating": null,
       "ratingCount": 0,
       "regularPrice": 1599.99,
-      "saleEndDate": "2026-12-21T06:59:59.000Z",
+      "saleEndDate": null,
       "seller": "LULUBUY",
       "sku": "20443168",
       "specs": {
@@ -3904,7 +3909,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20444/20444019.png",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) ASUS TUF Gaming 16 Gaming Laptop, AMD Ryzen 7 260, 16\" FHD+ (1920x1200) 144Hz Display, 16GB DDR5, 512GB SSD, NVIDIA GeForce RTX 5050, Windows 11 Home",
       "price": 1199.95,
@@ -3929,5 +3934,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-21T03:36:18.819Z"
+  "updatedAt": "2026-12-21T11:08:54.538Z"
 }
