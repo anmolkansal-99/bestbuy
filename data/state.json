@@ -938,6 +938,18 @@
       "sku": "19964307",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-dell-16-in-large-touchscreen-gaming-on-amd-ryzen-7-250-w-amd-radeon-780m-32gb-ram-2tb-ssd-high-end-38-tops-for-ai-black/19964307"
     },
+    "19965092": {
+      "brand": "Dell",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-10-29T07:26:59.347Z",
+      "goneAt": "2026-12-21T20:12:12.742Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/199/19965/19965092.png",
+      "name": "Open Box Dell 16-in Large High Performance Touchscreen, Gaming on AMD Ryzen 7 250 w/ AMD Radeon 780M, 32GB RAM, 2TB SSD, High-end 38 TOPS for AI, Black",
+      "price": 1699.97,
+      "regularPrice": 3099,
+      "sku": "19965092",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-dell-16-in-large-high-performance-touchscreen-gaming-on-amd-ryzen-7-250-w-amd-radeon-780m-32gb-ram-2tb-ssd-high-end-38-tops-for-ai-black/19965092"
+    },
     "20014485": {
       "brand": "ASUS",
       "condition": "Open Box",
@@ -1525,6 +1537,18 @@
       "regularPrice": 2000,
       "sku": "20443680",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-slim-5-16-wqxga-amd-ryzen-7-7735hs-processor-16gb-1tb-ssd-geforce-rtx-4070-max-q-8gb-win-11/20443680"
+    },
+    "20444019": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-20T07:11:18.752Z",
+      "goneAt": "2026-12-21T20:12:12.742Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20444/20444019.png",
+      "name": "Refurbished (Excellent) ASUS TUF Gaming 16 Gaming Laptop, AMD Ryzen 7 260, 16\" FHD+ (1920x1200) 144Hz Display, 16GB DDR5, 512GB SSD, NVIDIA GeForce RTX 5050, Windows 11 Home",
+      "price": 1199.95,
+      "regularPrice": 1749.99,
+      "sku": "20444019",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-16-gaming-laptop-amd-ryzen-7-260-16-fhd-1920x1200-144hz-display-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5050-windows-11-home/20444019"
     }
   },
   "lastHeartbeatAt": "2026-12-08T12:25:30.094Z",
@@ -1729,7 +1753,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/192/19284/19284590.jpeg",
       "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS TUF Gaming F17 17.3\" Gaming Laptop - Mecha Grey (Intel Core 5 210H/16GB RAM/1TB SSD/GeForce RTX 4050)",
       "price": 1119.97,
@@ -2969,39 +2993,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-thin-15-6-gaming-laptop-intel-core-5-210h-4-8ghz-rtx-3050-1tb-nvme-ssd-32gb-ram-win-11/19955449"
     },
-    "19965092": {
-      "availabilityText": "",
-      "brand": "Dell",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-10-29T07:26:59.347Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/199/19965/19965092.png",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box Dell 16-in Large High Performance Touchscreen, Gaming on AMD Ryzen 7 250 w/ AMD Radeon 780M, 32GB RAM, 2TB SSD, High-end 38 TOPS for AI, Black",
-      "price": 1699.97,
-      "priceHistory": [
-        {
-          "p": 1699.97,
-          "t": "2026-12-06T21:18:23.386Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 3099,
-      "relistedAt": "2026-12-06T21:18:23.386Z",
-      "saleEndDate": null,
-      "seller": "Circle Tech",
-      "sku": "19965092",
-      "specs": {},
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-dell-16-in-large-high-performance-touchscreen-gaming-on-amd-ryzen-7-250-w-amd-radeon-780m-32gb-ram-2tb-ssd-high-end-38-tops-for-ai-black/19965092"
-    },
     "20014487": {
       "availabilityText": "",
       "brand": "HP",
@@ -3162,16 +3153,12 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20171/20171454.jpeg",
-      "lastPriceChangeAt": "2026-12-20T07:11:18.752Z",
+      "lastPriceChangeAt": "2026-12-21T20:12:12.742Z",
       "missCount": 0,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/16GB RAM/1TB SSD/GeForce RTX 5050/Windows 11 Home)",
-      "price": 1579.99,
+      "price": 1549.99,
       "priceHistory": [
-        {
-          "p": 1729.99,
-          "t": "2026-12-05T08:31:37.175Z"
-        },
         {
           "p": 1759.99,
           "t": "2026-12-05T17:26:44.625Z"
@@ -3215,6 +3202,10 @@
         {
           "p": 1579.99,
           "t": "2026-12-20T07:11:18.752Z"
+        },
+        {
+          "p": 1549.99,
+          "t": "2026-12-21T20:12:12.742Z"
         }
       ],
       "rating": null,
@@ -3282,7 +3273,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20183/20183818.jpg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 5 220/16GB RAM/512GB SSD/GeForce RTX 4050/Windows 11 Home)",
       "price": 1214.99,
@@ -3464,7 +3455,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20200/20200962.jpg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - MSI Cyborg 17 17.3\" 144Hz Gaming Laptop - Intel Core 7 240H - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Translucent Black",
       "price": 1259.99,
@@ -3541,7 +3532,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20229/20229766.jpg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/16GB RAM/1TB SSD/GeForce RTX 5050/Windows 11 Home)",
       "price": 1619.99,
@@ -3712,6 +3703,41 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-essential-15-3-gaming-laptop-intel-core-5-205h-8gb-ddr5-ram-512gb-ssd-nvidia-geforce-rtx-3050-windows-11-home-luna-grey/20350153"
     },
+    "20381717": {
+      "availabilityText": "",
+      "brand": "Acer",
+      "buyable": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-21T20:12:12.742Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": false,
+        "onlineOnly": false,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/203/20381/20381717.jpg",
+      "missCount": 0,
+      "model": null,
+      "name": "Open Box - Acer Nitro V 15 15.6\" 165Hz Gaming Laptop - AMD R7 7735HS - 16GB RAM - 512GB SSD - RTX3050 - Windows 11 - Black",
+      "price": 1449.99,
+      "priceHistory": [
+        {
+          "p": 1449.99,
+          "t": "2026-12-21T20:12:12.742Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1449.99,
+      "saleEndDate": null,
+      "seller": null,
+      "sku": "20381717",
+      "specs": {
+        "refresh": "165 Hz",
+        "screen": "15.6\""
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-165hz-gaming-laptop-amd-r7-7735hs-16gb-ram-512gb-ssd-rtx3050-windows-11-black/20381717"
+    },
     "20400530": {
       "availabilityText": "",
       "brand": null,
@@ -3820,6 +3846,42 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-thinkpad-p15v-gen-3-15-6-fhd-gaming-laptop-intel-i7-12800h-up-to-4-8ghz-nvidia-t1200-4gb-gddr6-32gb-ddr5-ram-512gb-ssd-backlit-keys-win-11-pro/20405396"
     },
+    "20433283": {
+      "availabilityText": "",
+      "brand": "Acer",
+      "buyable": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-21T20:12:12.742Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": false,
+        "onlineOnly": false,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/204/20433/20433283.jpg",
+      "missCount": 0,
+      "model": null,
+      "name": "Open Box - Acer Predator Atlas 8\" Touch Gaming Console - Black (Intel Arc G3 Extreme/24GB RAM/512GB SSD/Windows 11)",
+      "price": 1799.99,
+      "priceHistory": [
+        {
+          "p": 1799.99,
+          "t": "2026-12-21T20:12:12.742Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1799.99,
+      "saleEndDate": null,
+      "seller": null,
+      "sku": "20433283",
+      "specs": {
+        "gpu": "Intel Arc G3 Extreme",
+        "ram": "24GB RAM",
+        "storage": "512GB SSD"
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-predator-atlas-8-touch-gaming-console-black-intel-arc-g3-extreme-24gb-ram-512gb-ssd-windows-11/20433283"
+    },
     "20435838": {
       "availabilityText": "",
       "brand": "MSI",
@@ -3895,44 +3957,9 @@
         "storage": "512GB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-gaming-v16-16-inch-wuxga-144hz-laptop-matte-black-core-7-240h-16gb-512gb-ssd-rtx-3050-6gb/20443168"
-    },
-    "20444019": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-12-20T07:11:18.752Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20444/20444019.png",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) ASUS TUF Gaming 16 Gaming Laptop, AMD Ryzen 7 260, 16\" FHD+ (1920x1200) 144Hz Display, 16GB DDR5, 512GB SSD, NVIDIA GeForce RTX 5050, Windows 11 Home",
-      "price": 1199.95,
-      "priceHistory": [
-        {
-          "p": 1199.95,
-          "t": "2026-12-20T07:11:18.752Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1749.99,
-      "saleEndDate": "2026-12-22T06:59:59.000Z",
-      "seller": "MR ROBOT",
-      "sku": "20444019",
-      "specs": {
-        "refresh": "144 Hz",
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-16-gaming-laptop-amd-ryzen-7-260-16-fhd-1920x1200-144hz-display-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5050-windows-11-home/20444019"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-21T11:08:54.538Z"
+  "updatedAt": "2026-12-21T20:12:12.742Z"
 }
