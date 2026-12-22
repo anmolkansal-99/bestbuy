@@ -74,42 +74,6 @@
       "sku": "17143891",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-strix-g15-15-6-gaming-laptop-eclipse-grey-amd-ryzen-9-6900hx-512gb-ssd-32gb-ram-rtx-3050/17143891"
     },
-    "17143897": {
-      "brand": "ASUS",
-      "condition": "Open Box",
-      "firstSeenAt": "2026-10-29T16:33:03.024Z",
-      "goneAt": "2026-11-06T21:55:45.092Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/171/17143/17143897.jpeg",
-      "name": "Open Box - ASUS ROG Strix G16 16\" Gaming Laptop -Eclipse Grey (Intel i7-13650HX/512GB SSD/32GB RAM/GeForce RTX 4050)",
-      "price": 1234.97,
-      "regularPrice": 1299.97,
-      "sku": "17143897",
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-strix-g16-16-gaming-laptop-eclipse-grey-intel-i7-13650hx-512gb-ssd-32gb-ram-geforce-rtx-4050/17143897"
-    },
-    "17233582": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-05T22:17:10.002Z",
-      "goneAt": "2026-11-07T01:28:41.860Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/172/17233/17233582.jpeg",
-      "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" Gaming Laptop -Eclipse Grey (Intel Ci7-13650HX/512GB SSD/32GB RAM/GeForce RTX 4050)",
-      "price": 1169.97,
-      "regularPrice": 1299.97,
-      "sku": "17233582",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-gaming-laptop-eclipse-grey-intel-ci7-13650hx-512gb-ssd-32gb-ram-geforce-rtx-4050/17233582"
-    },
-    "17291517": {
-      "brand": "Acer",
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-16T09:50:24.410Z",
-      "goneAt": "2026-12-18T07:16:01.275Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/172/17291/17291517.jpeg",
-      "name": "Acer 15.6\" Nitro (Intel I5-12450H/8Gb RAM/512Gb SSD/Nvidia RTX3050/Win11) - Open Box w/ 1 Year Warranty",
-      "price": 1150,
-      "regularPrice": 1299,
-      "sku": "17291517",
-      "url": "https://www.bestbuy.ca/en-ca/product/acer-15-6-nitro-intel-i5-12450h-8gb-ram-512gb-ssd-nvidia-rtx3050-win11-open-box-w-1-year-warranty/17291517"
-    },
     "17731818": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1593,6 +1557,44 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-acer-nitro-15-6-144hz-gaming-laptop-amd-ryzen-7-5800h-8gb-ddr4-512gb-ssd-rtx-3060-windows-10-home-shale-black/16005501"
     },
+    "16632785": {
+      "availabilityText": "",
+      "brand": "Acer",
+      "buyable": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-22T02:08:23.865Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/166/16632/16632785.jpeg",
+      "missCount": 0,
+      "model": null,
+      "name": "Acer 15.6\" Nitro 165Hz Laptop (AMD Ryzen 7-5800H/16Gb Ram/1.0Tb SSD/RTX3070/Win11) - Open Box w/ 1 Year Warranty",
+      "price": 1199,
+      "priceHistory": [
+        {
+          "p": 1199,
+          "t": "2026-12-22T02:08:23.865Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1999,
+      "saleEndDate": null,
+      "seller": "Acer Authorized Canada",
+      "sku": "16632785",
+      "specs": {
+        "cpu": "AMD Ryzen 7-5800H",
+        "ram": "16Gb RAM",
+        "refresh": "165 Hz",
+        "screen": "15.6\"",
+        "storage": "1.0Tb SSD"
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/acer-15-6-nitro-165hz-laptop-amd-ryzen-7-5800h-16gb-ram-1-0tb-ssd-rtx3070-win11-open-box-w-1-year-warranty/16632785"
+    },
     "17187382": {
       "availabilityText": "",
       "brand": "Lenovo",
@@ -1627,6 +1629,45 @@
         "screen": "16\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-slim-5i-16-240hz-gaming-laptop-intel-core-i7-13700h-16gb-ddr5-512gb-ssd-rtx-4060-windows-11-home-storm-grey/17187382"
+    },
+    "17291517": {
+      "availabilityText": "",
+      "brand": "Acer",
+      "buyable": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-16T09:50:24.410Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/172/17291/17291517.jpeg",
+      "missCount": 0,
+      "model": null,
+      "name": "Acer 15.6\" Nitro (Intel I5-12450H/8Gb RAM/512Gb SSD/Nvidia RTX3050/Win11) - Open Box w/ 1 Year Warranty",
+      "price": 1150,
+      "priceHistory": [
+        {
+          "p": 1150,
+          "t": "2026-12-22T02:08:23.865Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1299,
+      "relistedAt": "2026-12-22T02:08:23.865Z",
+      "saleEndDate": null,
+      "seller": "Acer Authorized Canada",
+      "sku": "17291517",
+      "specs": {
+        "cpu": "Intel I5-12450H",
+        "gpu": "Nvidia RTX3050",
+        "ram": "8Gb RAM",
+        "screen": "15.6\"",
+        "storage": "512Gb SSD"
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/acer-15-6-nitro-intel-i5-12450h-8gb-ram-512gb-ssd-nvidia-rtx3050-win11-open-box-w-1-year-warranty/17291517"
     },
     "17686633": {
       "availabilityText": "",
@@ -1753,7 +1794,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/192/19284/19284590.jpeg",
       "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS TUF Gaming F17 17.3\" Gaming Laptop - Mecha Grey (Intel Core 5 210H/16GB RAM/1TB SSD/GeForce RTX 4050)",
       "price": 1119.97,
@@ -3273,7 +3314,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20183/20183818.jpg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 5 220/16GB RAM/512GB SSD/GeForce RTX 4050/Windows 11 Home)",
       "price": 1214.99,
@@ -3455,7 +3496,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20200/20200962.jpg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - MSI Cyborg 17 17.3\" 144Hz Gaming Laptop - Intel Core 7 240H - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Translucent Black",
       "price": 1259.99,
@@ -3492,7 +3533,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20209/20209700.jpeg",
       "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 165Hz Gaming Laptop - Intel Core Ultra 7 255HX - 16GB DDR5 - 512GB SSD - RTX 5060 - Windows 11 - Eclipse Grey",
       "price": 1664.95,
@@ -3532,7 +3573,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20229/20229766.jpg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/16GB RAM/1TB SSD/GeForce RTX 5050/Windows 11 Home)",
       "price": 1619.99,
@@ -3930,11 +3971,11 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443168.png",
-      "lastPriceChangeAt": "2026-12-21T11:08:54.538Z",
+      "lastPriceChangeAt": "2026-12-22T02:08:23.865Z",
       "missCount": 0,
       "model": null,
       "name": "Open Box - ASUS Gaming V16 16-inch WUXGA 144Hz Laptop - Matte Black (Core 7 240H / 16GB / 512GB SSD / RTX 3050 6GB)",
-      "price": 1599.99,
+      "price": 1199.99,
       "priceHistory": [
         {
           "p": 1199.99,
@@ -3943,12 +3984,16 @@
         {
           "p": 1599.99,
           "t": "2026-12-21T11:08:54.538Z"
+        },
+        {
+          "p": 1199.99,
+          "t": "2026-12-22T02:08:23.865Z"
         }
       ],
       "rating": null,
       "ratingCount": 0,
       "regularPrice": 1599.99,
-      "saleEndDate": null,
+      "saleEndDate": "2027-01-01T06:59:59.000Z",
       "seller": "LULUBUY",
       "sku": "20443168",
       "specs": {
@@ -3957,9 +4002,44 @@
         "storage": "512GB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-gaming-v16-16-inch-wuxga-144hz-laptop-matte-black-core-7-240h-16gb-512gb-ssd-rtx-3050-6gb/20443168"
+    },
+    "20445197": {
+      "availabilityText": "",
+      "brand": "Acer",
+      "buyable": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-22T02:08:23.865Z",
+      "flags": {
+        "clearance": false,
+        "marketplace": true,
+        "onlineOnly": true,
+        "storeOnly": false
+      },
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20445/20445197.jpeg",
+      "missCount": 0,
+      "model": null,
+      "name": "Acer Nitro V 15 15.6\" 165Hz Gaming Laptop AMD Ryzen 5 7535HS 1TB SSD 16GB GeForce RTX4050 6GB Windows 11 Home Black Open Box",
+      "price": 1448,
+      "priceHistory": [
+        {
+          "p": 1448,
+          "t": "2026-12-22T02:08:23.865Z"
+        }
+      ],
+      "rating": null,
+      "ratingCount": 0,
+      "regularPrice": 1999,
+      "saleEndDate": "2027-01-14T06:59:59.000Z",
+      "seller": "Mega PC Mall",
+      "sku": "20445197",
+      "specs": {
+        "refresh": "165 Hz",
+        "screen": "15.6\""
+      },
+      "url": "https://www.bestbuy.ca/en-ca/product/acer-nitro-v-15-15-6-165hz-gaming-laptop-amd-ryzen-5-7535hs-1tb-ssd-16gb-geforce-rtx4050-6gb-windows-11-home-black-open-box/20445197"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-21T20:12:12.742Z"
+  "updatedAt": "2026-12-22T02:08:23.865Z"
 }
