@@ -374,18 +374,6 @@
       "sku": "19336437",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-v16-16-gaming-laptop-matte-black-intel-core-i5-210h-16gb-ram-512gb-ssd-geforce-rtx-3050-win-11/19336437"
     },
-    "19336438": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-03T21:10:32.371Z",
-      "goneAt": "2026-11-07T14:19:21.183Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19336/19336438.jpeg",
-      "name": "Refurbished (Excellent) - ASUS TUF F15 15.6\" 144Hz Gaming Laptop - Intel Core i7-13620H - 16GB DDR5 - 1TB SSD - RTX 4060 - Windows 11 Home - Mecha Grey",
-      "price": 1439.97,
-      "regularPrice": 1799.97,
-      "sku": "19336438",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-f15-15-6-144hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr5-1tb-ssd-rtx-4060-windows-11-home-mecha-grey/19336438"
-    },
     "19361507": {
       "brand": "HP",
       "condition": "Open Box",
@@ -878,18 +866,6 @@
       "sku": "19757869",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-alienware-aurora-16-gaming-laptop-blue-intel-core-7-240h-16gb-ram-1tb-ssd-geforce-rtx-5050-windows-11-home/19757869"
     },
-    "19825458": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-03T07:30:25.494Z",
-      "goneAt": "2026-11-07T14:19:21.183Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/198/19825/19825458.jpeg",
-      "name": "Refurbished Excellent-ASUS TUF A16 16\" WUXGA 144Hz Gaming Laptop, AMD Ryzen 7 7445HS, NVIDIA GeForce RTX 4050 6GB GDDR6, 512GB SSD, 16GB DDR5, Backlit , Wi-Fi 6, Win 11, Gray",
-      "price": 1299,
-      "regularPrice": 1679,
-      "sku": "19825458",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-a16-16-wuxga-144hz-gaming-laptop-amd-ryzen-7-7445hs-nvidia-geforce-rtx-4050-6gb-gddr6-512gb-ssd-16gb-ddr5-backlit-wi-fi-6-win-11-gray/19825458"
-    },
     "19948428": {
       "brand": "Acer",
       "condition": "Open Box",
@@ -1213,6 +1189,18 @@
       "regularPrice": 1899.99,
       "sku": "20208440",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-f16-16-gaming-laptop-off-black-intel-core-i7-14650hx-16gb-ram-512gb-ssd-geforce-rtx-5060-win11/20208440"
+    },
+    "20209700": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-10-30T22:54:52.327Z",
+      "goneAt": "2026-12-22T16:13:29.738Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20209/20209700.jpeg",
+      "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 165Hz Gaming Laptop - Intel Core Ultra 7 255HX - 16GB DDR5 - 512GB SSD - RTX 5060 - Windows 11 - Eclipse Grey",
+      "price": 1664.95,
+      "regularPrice": 2499.95,
+      "sku": "20209700",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-165hz-gaming-laptop-intel-core-ultra-7-255hx-16gb-ddr5-512gb-ssd-rtx-5060-windows-11-eclipse-grey/20209700"
     },
     "20209706": {
       "brand": null,
@@ -3417,47 +3405,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-mecha-grey-intel-core-5-205h-16gb-ram-512gb-ssd-geforce-rtx-3050/20200951"
     },
-    "20209700": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-10-30T22:54:52.327Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20209/20209700.jpeg",
-      "lastPriceChangeAt": "2026-12-18T22:23:25.780Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 165Hz Gaming Laptop - Intel Core Ultra 7 255HX - 16GB DDR5 - 512GB SSD - RTX 5060 - Windows 11 - Eclipse Grey",
-      "price": 1664.95,
-      "priceHistory": [
-        {
-          "p": 1929.95,
-          "t": "2026-12-15T22:13:21.420Z"
-        },
-        {
-          "p": 1664.95,
-          "t": "2026-12-18T22:23:25.780Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2499.95,
-      "relistedAt": "2026-12-15T22:13:21.420Z",
-      "saleEndDate": null,
-      "seller": "Tech Outlet Center",
-      "sku": "20209700",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-165hz-gaming-laptop-intel-core-ultra-7-255hx-16gb-ddr5-512gb-ssd-rtx-5060-windows-11-eclipse-grey/20209700"
-    },
     "20264702": {
       "availabilityText": "",
       "brand": null,
@@ -3900,5 +3847,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-22T08:46:03.342Z"
+  "updatedAt": "2026-12-22T16:13:29.738Z"
 }
