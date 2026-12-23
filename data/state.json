@@ -914,6 +914,18 @@
       "sku": "20119595",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-a16-16-gaming-laptop-mecha-grey-amd-ryzen-5-7535hs-16gb-ram-1tb-ssd-rtx-4050/20119595"
     },
+    "20140331": {
+      "brand": "Lenovo",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-05T22:17:10.002Z",
+      "goneAt": "2026-12-23T07:46:24.279Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20140/20140331.jpg",
+      "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Luna Grey",
+      "price": 1439.99,
+      "regularPrice": 1439.99,
+      "sku": "20140331",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5050-luna-grey/20140331"
+    },
     "20160968": {
       "brand": "ASUS",
       "condition": "Open Box",
@@ -1190,6 +1202,18 @@
       "sku": "20288349",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-alienware-15-3-gaming-laptop-black-amd-ryzen-5-220-16gb-ram-512gb-ssd-geforce-rtx-4050-windows-11-home/20288349"
     },
+    "20288554": {
+      "brand": null,
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-04T18:08:02.380Z",
+      "goneAt": "2026-12-23T07:46:24.279Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20288/20288554.jpg",
+      "name": "Open Box - HyperX OMEN 16 16\" 165Hz Gaming Laptop - AMD Ryzen 9 8940HX - 16GB DDR5 RAM - 512GB SSD - GeForce RTX 5070",
+      "price": 1799.99,
+      "regularPrice": 1799.99,
+      "sku": "20288554",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-hyperx-omen-16-16-165hz-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-ram-512gb-ssd-geforce-rtx-5070/20288554"
+    },
     "20288679": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1297,6 +1321,18 @@
       "regularPrice": 1699.99,
       "sku": "20395269",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-mecha-grey-intel-core-5-205h-16gb-ram-512gb-ssd-geforce-rtx-3050-win11/20395269"
+    },
+    "20433283": {
+      "brand": "Acer",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-21T20:12:12.742Z",
+      "goneAt": "2026-12-23T07:46:24.279Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/204/20433/20433283.jpg",
+      "name": "Open Box - Acer Predator Atlas 8\" Touch Gaming Console - Black (Intel Arc G3 Extreme/24GB RAM/512GB SSD/Windows 11)",
+      "price": 1799.99,
+      "regularPrice": 1799.99,
+      "sku": "20433283",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-predator-atlas-8-touch-gaming-console-black-intel-arc-g3-extreme-24gb-ram-512gb-ssd-windows-11/20433283"
     },
     "20435837": {
       "brand": "Acer",
@@ -1433,7 +1469,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/171/17144/17144739.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS TUF F15 15.6\" Gaming Laptop - Grey (Intel Core i5-11400H/512GB SSD/8GB RAM/RTX 3050/Win11)",
       "price": 654.97,
@@ -1810,7 +1846,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19361/19361507.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - HP Victus 15.6\" Gaming Laptop - Mica Silver (Intel Core i5-13420H/16GB RAM/512GB SSD/RTX 3050)",
       "price": 884.97,
@@ -3150,42 +3186,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-strix-g16-16-165hz-gaming-laptop-intel-core-ultra-7-255hx-16gb-ddr5-512gb-ssd-rtx-5060-windows-11-eclipse-grey/20129662"
     },
-    "20140331": {
-      "availabilityText": "",
-      "brand": "Lenovo",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-05T22:17:10.002Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": false,
-        "onlineOnly": false,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/201/20140/20140331.jpg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Luna Grey",
-      "price": 1439.99,
-      "priceHistory": [
-        {
-          "p": 1439.99,
-          "t": "2026-12-18T18:34:42.340Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1439.99,
-      "relistedAt": "2026-12-18T18:34:42.340Z",
-      "saleEndDate": null,
-      "seller": null,
-      "sku": "20140331",
-      "specs": {
-        "refresh": "144 Hz",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5050-luna-grey/20140331"
-    },
     "20157166": {
       "availabilityText": "",
       "brand": "ASUS",
@@ -3687,7 +3687,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20226/20226482.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - MSI Cyborg 17 17.3\" 144Hz Gaming Laptop - Intel Core 7 240H - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Windows 11 - Translucent Black",
       "price": 1174.99,
@@ -3818,42 +3818,6 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-loq-15-6-144hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5060-win11-home-luna-grey/20266068"
-    },
-    "20288554": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-04T18:08:02.380Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": false,
-        "onlineOnly": false,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/202/20288/20288554.jpg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - HyperX OMEN 16 16\" 165Hz Gaming Laptop - AMD Ryzen 9 8940HX - 16GB DDR5 RAM - 512GB SSD - GeForce RTX 5070",
-      "price": 1799.99,
-      "priceHistory": [
-        {
-          "p": 1799.99,
-          "t": "2026-12-18T18:34:42.340Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1799.99,
-      "relistedAt": "2026-12-18T18:34:42.340Z",
-      "saleEndDate": null,
-      "seller": null,
-      "sku": "20288554",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-hyperx-omen-16-16-165hz-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-ram-512gb-ssd-geforce-rtx-5070/20288554"
     },
     "20333801": {
       "availabilityText": "",
@@ -4122,7 +4086,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20405/20405396.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "(Refurbished Excellent) Lenovo ThinkPad P15v Gen 3 15.6\" FHD Gaming Laptop, Intel i7-12800H up to 4.8GHz, NVIDIA T1200 4GB GDDR6, 32GB DDR5 RAM, 512GB SSD, Backlit Keys, Win 11 Pro",
       "price": 1099.99,
@@ -4143,42 +4107,6 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-thinkpad-p15v-gen-3-15-6-fhd-gaming-laptop-intel-i7-12800h-up-to-4-8ghz-nvidia-t1200-4gb-gddr6-32gb-ddr5-ram-512gb-ssd-backlit-keys-win-11-pro/20405396"
-    },
-    "20433283": {
-      "availabilityText": "",
-      "brand": "Acer",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-21T20:12:12.742Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": false,
-        "onlineOnly": false,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/150x150/204/20433/20433283.jpg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Acer Predator Atlas 8\" Touch Gaming Console - Black (Intel Arc G3 Extreme/24GB RAM/512GB SSD/Windows 11)",
-      "price": 1799.99,
-      "priceHistory": [
-        {
-          "p": 1799.99,
-          "t": "2026-12-21T20:12:12.742Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1799.99,
-      "saleEndDate": null,
-      "seller": null,
-      "sku": "20433283",
-      "specs": {
-        "gpu": "Intel Arc G3 Extreme",
-        "ram": "24GB RAM",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-predator-atlas-8-touch-gaming-console-black-intel-arc-g3-extreme-24gb-ram-512gb-ssd-windows-11/20433283"
     },
     "20435838": {
       "availabilityText": "",
@@ -4333,5 +4261,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-23T01:33:28.204Z"
+  "updatedAt": "2026-12-23T07:46:24.279Z"
 }
