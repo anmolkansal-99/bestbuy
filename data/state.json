@@ -1453,6 +1453,18 @@
       "regularPrice": 1749.99,
       "sku": "20444019",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-16-gaming-laptop-amd-ryzen-7-260-16-fhd-1920x1200-144hz-display-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5050-windows-11-home/20444019"
+    },
+    "20446686": {
+      "brand": "Acer",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-23T01:33:28.204Z",
+      "goneAt": "2026-12-24T14:27:47.123Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20446/20446686.jpeg",
+      "name": "Open Box - Acer Predator Helios Neo 16\" 165Hz Gaming Laptop, Intel Core i7-13700HX, RTX 4050, 32GB RAM, 2TB SSD - Grey",
+      "price": 1799.99,
+      "regularPrice": 1799.99,
+      "sku": "20446686",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-predator-helios-neo-16-165hz-gaming-laptop-intel-core-i7-13700hx-rtx-4050-32gb-ram-2tb-ssd-grey/20446686"
     }
   },
   "lastHeartbeatAt": "2026-12-08T12:25:30.094Z",
@@ -2736,7 +2748,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/196/19613/19613661.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - ASUS TUF Gaming A16 16\" Gaming Laptop - Mecha Grey (AMD Ryzen 7 7445HS/16GB RAM/512GB SSD/RTX 4050)",
       "price": 1034.97,
@@ -3178,7 +3190,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20129/20129662.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box -ASUS ROG Strix G16 16\" 165Hz Gaming Laptop -Intel Core Ultra 7 255HX -16GB DDR5 -512GB SSD -RTX 5060 -Windows 11 -Eclipse Grey",
       "price": 1754.95,
@@ -3702,14 +3714,19 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20264/20264702.png",
+      "lastPriceChangeAt": "2026-12-24T14:27:47.123Z",
       "missCount": 0,
       "model": null,
       "name": "Refurbished (Excellent) -Dell Alienware 15 15.3\" WUXGA 165Hz Gaming Laptop, GeForce RTX 4050 6GB GDDR6, AMD Ryzen 5 220, 512GB SSD, 16GB DDR5, Backlit, Wi-Fi 6, Win 11, Black",
-      "price": 1399,
+      "price": 1379,
       "priceHistory": [
         {
           "p": 1399,
           "t": "2026-10-30T13:59:25.432Z"
+        },
+        {
+          "p": 1379,
+          "t": "2026-12-24T14:27:47.123Z"
         }
       ],
       "rating": null,
@@ -3809,7 +3826,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20345/20345167.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - Lenovo LOQ 15.6\" 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5050 - Windows 11 Home - Luna Grey",
       "price": 1274.99,
@@ -4166,44 +4183,9 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/acer-nitro-v-15-15-6-165hz-gaming-laptop-amd-ryzen-5-7535hs-1tb-ssd-16gb-geforce-rtx4050-6gb-windows-11-home-black-open-box/20445197"
-    },
-    "20446686": {
-      "availabilityText": "",
-      "brand": "Acer",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-23T01:33:28.204Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20446/20446686.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Acer Predator Helios Neo 16\" 165Hz Gaming Laptop, Intel Core i7-13700HX, RTX 4050, 32GB RAM, 2TB SSD - Grey",
-      "price": 1799.99,
-      "priceHistory": [
-        {
-          "p": 1799.99,
-          "t": "2026-12-23T01:33:28.204Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1799.99,
-      "saleEndDate": null,
-      "seller": "Payless Electronics",
-      "sku": "20446686",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-predator-helios-neo-16-165hz-gaming-laptop-intel-core-i7-13700hx-rtx-4050-32gb-ram-2tb-ssd-grey/20446686"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-24T06:49:49.097Z"
+  "updatedAt": "2026-12-24T14:27:47.123Z"
 }
