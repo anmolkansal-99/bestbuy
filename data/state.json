@@ -3691,7 +3691,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20209/20209700.jpeg",
       "lastPriceChangeAt": "2026-12-25T00:07:29.429Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 165Hz Gaming Laptop - Intel Core Ultra 7 255HX - 16GB DDR5 - 512GB SSD - RTX 5060 - Windows 11 - Eclipse Grey",
       "price": 1414.95,
@@ -3955,7 +3955,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20345/20345070.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/32GB RAM/1TB SSD/GeForce RTX 5060/Windows 11 Home)",
       "price": 1754.99,
@@ -4143,7 +4143,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20400/20400536.jpeg",
       "lastPriceChangeAt": "2026-12-25T00:07:29.429Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" Gaming Laptop - Eclipse Grey (AMD Ryzen 9 8940HX/16GB RAM/512GB SSD/GeForce RTX 5060/Win11)",
       "price": 1664.99,
@@ -4333,5 +4333,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-25T00:07:29.429Z"
+  "updatedAt": "2026-12-25T05:48:41.940Z"
 }
