@@ -1106,6 +1106,18 @@
       "sku": "20208440",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-f16-16-gaming-laptop-off-black-intel-core-i7-14650hx-16gb-ram-512gb-ssd-geforce-rtx-5060-win11/20208440"
     },
+    "20209700": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-10-30T22:54:52.327Z",
+      "goneAt": "2026-12-25T19:00:04.007Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20209/20209700.jpeg",
+      "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 165Hz Gaming Laptop - Intel Core Ultra 7 255HX - 16GB DDR5 - 512GB SSD - RTX 5060 - Windows 11 - Eclipse Grey",
+      "price": 1414.95,
+      "regularPrice": 2499.95,
+      "sku": "20209700",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-165hz-gaming-laptop-intel-core-ultra-7-255hx-16gb-ddr5-512gb-ssd-rtx-5060-windows-11-eclipse-grey/20209700"
+    },
     "20209706": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1189,18 +1201,6 @@
       "regularPrice": 1449.99,
       "sku": "20265327",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-alienware-15-3-gaming-laptop-black-amd-ryzen-5-220-16gb-ram-512gb-ssd-geforce-rtx-4050-windows-11-home/20265327"
-    },
-    "20280214": {
-      "brand": "Lenovo",
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-03T07:30:25.494Z",
-      "goneAt": "2026-11-10T17:58:31.682Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20280/20280214.jpeg",
-      "name": "Open Box - Lenovo LOQ 15IAX9 15.6\"FHD 144Hz Gaming Laptop, i5-12450HX, 16GB/512GB, RTX 2050 4GB, WiFi+BT",
-      "price": 949.99,
-      "regularPrice": 1299.99,
-      "sku": "20280214",
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-lenovo-loq-15iax9-15-6-fhd-144hz-gaming-laptop-i5-12450hx-16gb-512gb-rtx-2050-4gb-wifibt/20280214"
     },
     "20288345": {
       "brand": null,
@@ -1298,6 +1298,18 @@
       "sku": "20344664",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-cyborg-14-a13v-14-gaming-laptop-black-intel-core-i7-13620h-1tb-ssd-16gb-ram-geforce-rtx-4050/20344664"
     },
+    "20345070": {
+      "brand": "Alienware",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-25T00:07:29.429Z",
+      "goneAt": "2026-12-25T19:00:04.007Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20345/20345070.jpeg",
+      "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/32GB RAM/1TB SSD/GeForce RTX 5060/Windows 11 Home)",
+      "price": 1754.99,
+      "regularPrice": 2999.99,
+      "sku": "20345070",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-alienware-15-3-gaming-laptop-black-amd-ryzen-7-260-32gb-ram-1tb-ssd-geforce-rtx-5060-windows-11-home/20345070"
+    },
     "20345167": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1357,6 +1369,18 @@
       "regularPrice": 1699.99,
       "sku": "20395269",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-f16-16-gaming-laptop-mecha-grey-intel-core-5-205h-16gb-ram-512gb-ssd-geforce-rtx-3050-win11/20395269"
+    },
+    "20400536": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-12-12T10:58:51.951Z",
+      "goneAt": "2026-12-25T19:00:04.007Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20400/20400536.jpeg",
+      "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" Gaming Laptop - Eclipse Grey (AMD Ryzen 9 8940HX/16GB RAM/512GB SSD/GeForce RTX 5060/Win11)",
+      "price": 1664.99,
+      "regularPrice": 2299.99,
+      "sku": "20400536",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-gaming-laptop-eclipse-grey-amd-ryzen-9-8940hx-16gb-ram-512gb-ssd-geforce-rtx-5060-win11/20400536"
     },
     "20405396": {
       "brand": null,
@@ -3011,7 +3035,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/197/19796/19796477.jpeg",
       "lastPriceChangeAt": "2026-12-25T12:40:54.286Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 240Hz HDR Gaming Laptop - Intel Core i7-14650HX - 16GB DDR5 - 1TB SSD - RTX 5050 - Win11 - Eclipse Gray",
       "price": 1664.97,
@@ -3681,47 +3705,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-tuf-gaming-a16-16-165hz-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-512gb-ssd-geforce-rtx-5060-windows-11-jaeger-grey/20208436"
     },
-    "20209700": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-10-30T22:54:52.327Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20209/20209700.jpeg",
-      "lastPriceChangeAt": "2026-12-25T00:07:29.429Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 165Hz Gaming Laptop - Intel Core Ultra 7 255HX - 16GB DDR5 - 512GB SSD - RTX 5060 - Windows 11 - Eclipse Grey",
-      "price": 1414.95,
-      "priceHistory": [
-        {
-          "p": 1664.95,
-          "t": "2026-12-22T21:27:51.610Z"
-        },
-        {
-          "p": 1414.95,
-          "t": "2026-12-25T00:07:29.429Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2499.95,
-      "relistedAt": "2026-12-22T21:27:51.610Z",
-      "saleEndDate": null,
-      "seller": "Tech Outlet Center",
-      "sku": "20209700",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-165hz-gaming-laptop-intel-core-ultra-7-255hx-16gb-ddr5-512gb-ssd-rtx-5060-windows-11-eclipse-grey/20209700"
-    },
     "20229766": {
       "availabilityText": "",
       "brand": "Alienware",
@@ -3893,7 +3876,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20295/20295980.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - ASUS ROG Flow Z13 13.4\" Touchscreen Gaming Laptop - AMD Ryzen AI MAX+ 395 - 32GB RAM - 1TB SSD - AMD Radeon 8060S - Off Black",
       "price": 1929.99,
@@ -3949,44 +3932,6 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ram-1tb-ssd-geforce-rtx-5060-win11-black/20333801"
-    },
-    "20345070": {
-      "availabilityText": "",
-      "brand": "Alienware",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-25T00:07:29.429Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/203/20345/20345070.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Alienware 15.3\" Gaming Laptop - Black (AMD Ryzen 7 260/32GB RAM/1TB SSD/GeForce RTX 5060/Windows 11 Home)",
-      "price": 1754.99,
-      "priceHistory": [
-        {
-          "p": 1754.99,
-          "t": "2026-12-25T00:07:29.429Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2999.99,
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "20345070",
-      "specs": {
-        "cpu": "AMD Ryzen 7 260",
-        "gpu": "GeForce RTX 5060",
-        "ram": "32GB RAM",
-        "screen": "15.3\"",
-        "storage": "1TB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-alienware-15-3-gaming-laptop-black-amd-ryzen-7-260-32gb-ram-1tb-ssd-geforce-rtx-5060-windows-11-home/20345070"
     },
     "20350144": {
       "availabilityText": "",
@@ -4137,49 +4082,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-f16-16-165hz-gaming-laptop-intel-core-i7-14650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5070-windows-11-home-jaeger-grey/20400530"
     },
-    "20400536": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-12-12T10:58:51.951Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20400/20400536.jpeg",
-      "lastPriceChangeAt": "2026-12-25T00:07:29.429Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" Gaming Laptop - Eclipse Grey (AMD Ryzen 9 8940HX/16GB RAM/512GB SSD/GeForce RTX 5060/Win11)",
-      "price": 1664.99,
-      "priceHistory": [
-        {
-          "p": 1929.99,
-          "t": "2026-12-12T10:58:51.951Z"
-        },
-        {
-          "p": 1664.99,
-          "t": "2026-12-25T00:07:29.429Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 2299.99,
-      "saleEndDate": null,
-      "seller": "Tech Outlet Center",
-      "sku": "20400536",
-      "specs": {
-        "cpu": "AMD Ryzen 9 8940HX",
-        "gpu": "GeForce RTX 5060",
-        "ram": "16GB RAM",
-        "screen": "16\"",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-rog-strix-g16-16-gaming-laptop-eclipse-grey-amd-ryzen-9-8940hx-16gb-ram-512gb-ssd-geforce-rtx-5060-win11/20400536"
-    },
     "20435838": {
       "availabilityText": "",
       "brand": "MSI",
@@ -4316,7 +4218,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20445/20445197.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Acer Nitro V 15 15.6\" 165Hz Gaming Laptop AMD Ryzen 5 7535HS 1TB SSD 16GB GeForce RTX4050 6GB Windows 11 Home Black Open Box",
       "price": 1448,
@@ -4341,5 +4243,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-25T12:40:54.286Z"
+  "updatedAt": "2026-12-25T19:00:04.007Z"
 }
