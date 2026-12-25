@@ -1010,18 +1010,6 @@
       "sku": "20199724",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-15-6-fhd-144hz-gaming-laptop-intel-core-i7-13620h-nvidia-geforce-rtx-4050-1tb-ssd-16gb-ddr4-backlit-keyboard-hd-camera-win-11-pro-gray/20199724"
     },
-    "20200815": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-10-29T07:26:59.347Z",
-      "goneAt": "2026-11-10T22:53:02.957Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20200/20200815.jpeg",
-      "name": "Refurbished (Excellent) - MSI Thin A15 B7UC 15.6\" Gaming Laptop - Cosmos Gray (AMD Ryzen 5 7535HS/512GB SSD/16GB RAM/RTX 3050)",
-      "price": 1399.98,
-      "regularPrice": 1999.99,
-      "sku": "20200815",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-a15-b7uc-15-6-gaming-laptop-cosmos-gray-amd-ryzen-5-7535hs-512gb-ssd-16gb-ram-rtx-3050/20200815"
-    },
     "20200962": {
       "brand": "MSI",
       "condition": "Open Box",
@@ -1441,6 +1429,18 @@
       "regularPrice": 1749.99,
       "sku": "20444019",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-16-gaming-laptop-amd-ryzen-7-260-16-fhd-1920x1200-144hz-display-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5050-windows-11-home/20444019"
+    },
+    "20445197": {
+      "brand": "Acer",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-22T02:08:23.865Z",
+      "goneAt": "2026-12-25T23:21:45.339Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20445/20445197.jpeg",
+      "name": "Acer Nitro V 15 15.6\" 165Hz Gaming Laptop AMD Ryzen 5 7535HS 1TB SSD 16GB GeForce RTX4050 6GB Windows 11 Home Black Open Box",
+      "price": 1448,
+      "regularPrice": 1999,
+      "sku": "20445197",
+      "url": "https://www.bestbuy.ca/en-ca/product/acer-nitro-v-15-15-6-165hz-gaming-laptop-amd-ryzen-5-7535hs-1tb-ssd-16gb-geforce-rtx4050-6gb-windows-11-home-black-open-box/20445197"
     },
     "20446686": {
       "brand": "Acer",
@@ -3035,7 +3035,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/197/19796/19796477.jpeg",
       "lastPriceChangeAt": "2026-12-25T12:40:54.286Z",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Refurbished (Excellent) - ASUS ROG Strix G16 16\" 240Hz HDR Gaming Laptop - Intel Core i7-14650HX - 16GB DDR5 - 1TB SSD - RTX 5050 - Win11 - Eclipse Gray",
       "price": 1664.97,
@@ -3876,7 +3876,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20295/20295980.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - ASUS ROG Flow Z13 13.4\" Touchscreen Gaming Laptop - AMD Ryzen AI MAX+ 395 - 32GB RAM - 1TB SSD - AMD Radeon 8060S - Off Black",
       "price": 1929.99,
@@ -4204,44 +4204,9 @@
         "storage": "512GB SSD"
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-gaming-v16-16-inch-wuxga-144hz-laptop-matte-black-core-7-240h-16gb-512gb-ssd-rtx-3050-6gb/20443168"
-    },
-    "20445197": {
-      "availabilityText": "",
-      "brand": "Acer",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-22T02:08:23.865Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20445/20445197.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Acer Nitro V 15 15.6\" 165Hz Gaming Laptop AMD Ryzen 5 7535HS 1TB SSD 16GB GeForce RTX4050 6GB Windows 11 Home Black Open Box",
-      "price": 1448,
-      "priceHistory": [
-        {
-          "p": 1448,
-          "t": "2026-12-22T02:08:23.865Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1999,
-      "saleEndDate": "2027-01-14T06:59:59.000Z",
-      "seller": "Mega PC Mall",
-      "sku": "20445197",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/acer-nitro-v-15-15-6-165hz-gaming-laptop-amd-ryzen-5-7535hs-1tb-ssd-16gb-geforce-rtx4050-6gb-windows-11-home-black-open-box/20445197"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-25T19:00:04.007Z"
+  "updatedAt": "2026-12-25T23:21:45.339Z"
 }
