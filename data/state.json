@@ -614,6 +614,18 @@
       "sku": "19506746",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-hp-victus-15-6-gaming-laptop-mica-silver-amd-ryzen-ai-5-340-512gb-ssd-16gb-ram-geforce-rtx-5050/19506746"
     },
+    "19513055": {
+      "brand": null,
+      "condition": "Refurbished (Excellent)",
+      "firstSeenAt": "2026-10-29T07:26:59.347Z",
+      "goneAt": "2026-12-26T15:55:46.941Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/195/19513/19513055.jpeg",
+      "name": "Refurbished (Excellent) - MSI Thin 15 15.6\" Gaming Laptop - Cosmos Grey (Intel Core i7-13620H/512GB/16GB RAM/GeForce RTX 4060)",
+      "price": 1299,
+      "regularPrice": 1799,
+      "sku": "19513055",
+      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-15-15-6-gaming-laptop-cosmos-grey-intel-core-i7-13620h-512gb-16gb-ram-geforce-rtx-4060/19513055"
+    },
     "19513059": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -2655,53 +2667,6 @@
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr4-1tb-ssd-rtx-5060-windows-11-home-shale-black-w-1-year-warranty/19512751"
     },
-    "19513055": {
-      "availabilityText": "",
-      "brand": null,
-      "buyable": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-10-29T07:26:59.347Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/195/19513/19513055.jpeg",
-      "lastPriceChangeAt": "2026-12-11T21:05:27.572Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Refurbished (Excellent) - MSI Thin 15 15.6\" Gaming Laptop - Cosmos Grey (Intel Core i7-13620H/512GB/16GB RAM/GeForce RTX 4060)",
-      "price": 1299,
-      "priceHistory": [
-        {
-          "p": 1299,
-          "t": "2026-12-03T17:44:12.006Z"
-        },
-        {
-          "p": 1699,
-          "t": "2026-12-04T18:08:02.380Z"
-        },
-        {
-          "p": 1299,
-          "t": "2026-12-11T21:05:27.572Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1799,
-      "relistedAt": "2026-12-03T17:44:12.006Z",
-      "saleEndDate": null,
-      "seller": "MSI Canada Official",
-      "sku": "19513055",
-      "specs": {
-        "cpu": "Intel Core i7-13620H",
-        "gpu": "GeForce RTX 4060",
-        "ram": "16GB RAM",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-thin-15-15-6-gaming-laptop-cosmos-grey-intel-core-i7-13620h-512gb-16gb-ram-geforce-rtx-4060/19513055"
-    },
     "19613186": {
       "availabilityText": "",
       "brand": null,
@@ -3780,7 +3745,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20279/20279982.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - ASUS ROG Strix G16 16\" Gaming Laptop - Eclipse Grey (AMD Ryzen 9 8940HX/16GB RAM/512GB SSD/GeForce RTX 5060/Win11)",
       "price": 1754.99,
@@ -4117,5 +4082,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-26T09:47:42.956Z"
+  "updatedAt": "2026-12-26T15:55:46.941Z"
 }
