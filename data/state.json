@@ -86,6 +86,18 @@
       "sku": "17731818",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-msi-cyborg-15-a12u-15-6-gaming-laptop-intel-ci5-12450h-512gb-ssd-8gb-ram-geforce-rtx-2050/17731818"
     },
+    "17742085": {
+      "brand": "ASUS",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-25T00:07:29.429Z",
+      "goneAt": "2026-12-27T16:12:19.105Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/177/17742/17742085.jpeg",
+      "name": "Open Box - ASUS ROG Zephyrus G14 14\" Gaming Laptop (AMD Ryzen 7 7735HS/512GB SSD/16GB RAM/GeForce RTX 3050) -Eng",
+      "price": 1699,
+      "regularPrice": 1999,
+      "sku": "17742085",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-zephyrus-g14-14-gaming-laptop-amd-ryzen-7-7735hs-512gb-ssd-16gb-ram-geforce-rtx-3050-eng/17742085"
+    },
     "17908033": {
       "brand": "ASUS",
       "condition": "Open Box",
@@ -349,6 +361,18 @@
       "regularPrice": 999.97,
       "sku": "19361507",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-hp-victus-15-6-gaming-laptop-mica-silver-intel-core-i5-13420h-16gb-ram-512gb-ssd-rtx-3050/19361507"
+    },
+    "19385816": {
+      "brand": "Acer",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-11-17T18:46:46.998Z",
+      "goneAt": "2026-12-27T16:12:19.105Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19385/19385816.jpeg",
+      "name": "Open Box - Acer Nitro Lite 16\" 165Hz Gaming Laptop - Intel Core i7-13620H - 16GB DDR5 - 512GB SSD - RTX 4050 - Windows 11 Home - w/ 1 Year Warranty",
+      "price": 1450,
+      "regularPrice": 1699,
+      "sku": "19385816",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-lite-16-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr5-512gb-ssd-rtx-4050-windows-11-home-w-1-year-warranty/19385816"
     },
     "19387501": {
       "brand": null,
@@ -1418,6 +1442,18 @@
       "sku": "20436385",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-alienware-15-gaming-laptop-black-intel-core-5-210h-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-windows-11-home/20436385"
     },
+    "20443168": {
+      "brand": "ASUS",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-18T18:34:42.340Z",
+      "goneAt": "2026-12-27T16:12:19.105Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443168.png",
+      "name": "Open Box - ASUS Gaming V16 16-inch WUXGA 144Hz Laptop - Matte Black (Core 7 240H / 16GB / 512GB SSD / RTX 3050 6GB)",
+      "price": 1199.99,
+      "regularPrice": 1599.99,
+      "sku": "20443168",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-gaming-v16-16-inch-wuxga-144hz-laptop-matte-black-core-7-240h-16gb-512gb-ssd-rtx-3050-6gb/20443168"
+    },
     "20443680": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1698,44 +1734,6 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-dell-g15-15-6-165hz-gaming-laptop-intel-core-i7-13650hx-16gb-ddr5-512gb-ssd-geforce-rtx-4060-windows-11-home-dark-shadow-grey/17686633"
-    },
-    "17742085": {
-      "availabilityText": "",
-      "brand": "ASUS",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-25T00:07:29.429Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/177/17742/17742085.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - ASUS ROG Zephyrus G14 14\" Gaming Laptop (AMD Ryzen 7 7735HS/512GB SSD/16GB RAM/GeForce RTX 3050) -Eng",
-      "price": 1699,
-      "priceHistory": [
-        {
-          "p": 1699,
-          "t": "2026-12-25T00:07:29.429Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1999,
-      "saleEndDate": null,
-      "seller": "SellerKing",
-      "sku": "17742085",
-      "specs": {
-        "cpu": "AMD Ryzen 7 7735HS",
-        "gpu": "GeForce RTX 3050",
-        "ram": "16GB RAM",
-        "screen": "14\"",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-rog-zephyrus-g14-14-gaming-laptop-amd-ryzen-7-7735hs-512gb-ssd-16gb-ram-geforce-rtx-3050-eng/17742085"
     },
     "17920158": {
       "availabilityText": "",
@@ -2038,47 +2036,6 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-hp-victus-15-6-144hz-gaming-laptop-intel-core-i5-13420h-16gb-ddr4-512gb-ssd-rtx-4050-windows-11-home-mica-silver/19384855"
-    },
-    "19385816": {
-      "availabilityText": "",
-      "brand": "Acer",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-11-17T18:46:46.998Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19385/19385816.jpeg",
-      "lastPriceChangeAt": "2026-12-15T02:47:45.770Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - Acer Nitro Lite 16\" 165Hz Gaming Laptop - Intel Core i7-13620H - 16GB DDR5 - 512GB SSD - RTX 4050 - Windows 11 Home - w/ 1 Year Warranty",
-      "price": 1450,
-      "priceHistory": [
-        {
-          "p": 1399,
-          "t": "2026-12-08T23:40:15.418Z"
-        },
-        {
-          "p": 1450,
-          "t": "2026-12-15T02:47:45.770Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1699,
-      "relistedAt": "2026-12-08T23:40:15.418Z",
-      "saleEndDate": null,
-      "seller": "Acer Authorized Canada",
-      "sku": "19385816",
-      "specs": {
-        "refresh": "165 Hz",
-        "screen": "16\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-lite-16-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr5-512gb-ssd-rtx-4050-windows-11-home-w-1-year-warranty/19385816"
     },
     "19430010": {
       "availabilityText": "",
@@ -3529,7 +3486,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20208/20208436.jpeg",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - ASUS TUF Gaming A16 16\" 165Hz Gaming Laptop - AMD Ryzen 9 8940HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5060 - Windows 11 - Jaeger Grey",
       "price": 1764.99,
@@ -3854,54 +3811,9 @@
         "screen": "15.6\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-cyborg-a15-ai-15-6-144hz-gaming-laptop-amd-ryzen-7-260-16gb-ddr5-1tb-ssd-geforce-rtx-5060-windows-11-translucent-black/20435838"
-    },
-    "20443168": {
-      "availabilityText": "",
-      "brand": "ASUS",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-18T18:34:42.340Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20443/20443168.png",
-      "lastPriceChangeAt": "2026-12-22T02:08:23.865Z",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - ASUS Gaming V16 16-inch WUXGA 144Hz Laptop - Matte Black (Core 7 240H / 16GB / 512GB SSD / RTX 3050 6GB)",
-      "price": 1199.99,
-      "priceHistory": [
-        {
-          "p": 1199.99,
-          "t": "2026-12-18T18:34:42.340Z"
-        },
-        {
-          "p": 1599.99,
-          "t": "2026-12-21T11:08:54.538Z"
-        },
-        {
-          "p": 1199.99,
-          "t": "2026-12-22T02:08:23.865Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1599.99,
-      "saleEndDate": "2027-01-01T06:59:59.000Z",
-      "seller": "LULUBUY",
-      "sku": "20443168",
-      "specs": {
-        "gpu": "RTX 3050 6GB",
-        "refresh": "144 Hz",
-        "storage": "512GB SSD"
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-asus-gaming-v16-16-inch-wuxga-144hz-laptop-matte-black-core-7-240h-16gb-512gb-ssd-rtx-3050-6gb/20443168"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-27T09:14:35.273Z"
+  "updatedAt": "2026-12-27T16:12:19.105Z"
 }
