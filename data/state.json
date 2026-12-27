@@ -3296,7 +3296,7 @@
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/201/20198/20198421.jpeg",
       "lastPriceChangeAt": "2026-12-25T00:07:29.429Z",
-      "missCount": 0,
+      "missCount": 1,
       "model": null,
       "name": "Open Box - Alienware 15\" Gaming Laptop - Black (Intel Core 5 210H/16GB RAM/512GB SSD/NVIDIA GeForce RTX 3050/Windows 11 Home)",
       "price": 979.99,
@@ -3486,7 +3486,7 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/202/20208/20208436.jpeg",
-      "missCount": 1,
+      "missCount": 2,
       "model": null,
       "name": "Open Box - ASUS TUF Gaming A16 16\" 165Hz Gaming Laptop - AMD Ryzen 9 8940HX - 16GB DDR5 - 512GB SSD - GeForce RTX 5060 - Windows 11 - Jaeger Grey",
       "price": 1764.99,
@@ -3815,5 +3815,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-27T16:12:19.105Z"
+  "updatedAt": "2026-12-27T20:38:58.360Z"
 }
