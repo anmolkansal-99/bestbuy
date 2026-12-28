@@ -146,18 +146,6 @@
       "sku": "17986147",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-gaming-laptop-black-intel-core-i5-13420h-512gb-ssd-8gb-ram-rtx2050/17986147"
     },
-    "18268238": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-08T01:32:15.065Z",
-      "goneAt": "2026-11-13T07:57:55.021Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/182/18268/18268238.jpeg",
-      "name": "Refurbished (Excellent) Lenovo Legion 5 17ACH6H Laptop | 17.3\" 1920x1080 FHD | Ryzen 5 - 5600H - 512GB SSD Hard Drive - 16GB RAM - Nvidia GeForce GTX 1650 | 6 cores @ 4.2 GHz -",
-      "price": 899.99,
-      "regularPrice": 1299.99,
-      "sku": "18268238",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-5-17ach6h-laptop-17-3-1920x1080-fhd-ryzen-5-5600h-512gb-ssd-hard-drive-16gb-ram-nvidia-geforce-gtx-1650-6-cores-4-2-ghz/18268238"
-    },
     "18388179": {
       "brand": "Acer",
       "condition": "Open Box",
@@ -1454,6 +1442,18 @@
       "sku": "20435837",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-v-15-15-6-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ram-1tb-ssd-geforce-rtx-5060-win11-black/20435837"
     },
+    "20435838": {
+      "brand": "MSI",
+      "condition": "Open Box",
+      "firstSeenAt": "2026-12-17T18:59:25.448Z",
+      "goneAt": "2026-12-28T17:13:11.260Z",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20435/20435838.jpeg",
+      "name": "Open Box - MSI Cyborg A15 AI 15.6\" 144Hz Gaming Laptop - AMD Ryzen 7 260 - 16GB DDR5 - 1TB SSD - GeForce RTX 5060 - Windows 11 - Translucent Black",
+      "price": 1764.99,
+      "regularPrice": 1799.99,
+      "sku": "20435838",
+      "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-cyborg-a15-ai-15-6-144hz-gaming-laptop-amd-ryzen-7-260-16gb-ddr5-1tb-ssd-geforce-rtx-5060-windows-11-translucent-black/20435838"
+    },
     "20436385": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -1527,7 +1527,7 @@
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-predator-helios-neo-16-165hz-gaming-laptop-intel-core-i7-13700hx-rtx-4050-32gb-ram-2tb-ssd-grey/20446686"
     }
   },
-  "lastHeartbeatAt": "2026-12-08T12:25:30.094Z",
+  "lastHeartbeatAt": "2026-12-28T17:13:11.260Z",
   "listings": {
     "16005501": {
       "availabilityText": "",
@@ -3696,44 +3696,9 @@
         "screen": "16\""
       },
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-tuf-gaming-f16-16-165hz-gaming-laptop-intel-core-i7-14650hx-16gb-ddr5-512gb-ssd-geforce-rtx-5070-windows-11-home-jaeger-grey/20400530"
-    },
-    "20435838": {
-      "availabilityText": "",
-      "brand": "MSI",
-      "buyable": null,
-      "condition": "Open Box",
-      "firstSeenAt": "2026-12-17T18:59:25.448Z",
-      "flags": {
-        "clearance": false,
-        "marketplace": true,
-        "onlineOnly": true,
-        "storeOnly": false
-      },
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/204/20435/20435838.jpeg",
-      "missCount": 2,
-      "model": null,
-      "name": "Open Box - MSI Cyborg A15 AI 15.6\" 144Hz Gaming Laptop - AMD Ryzen 7 260 - 16GB DDR5 - 1TB SSD - GeForce RTX 5060 - Windows 11 - Translucent Black",
-      "price": 1764.99,
-      "priceHistory": [
-        {
-          "p": 1764.99,
-          "t": "2026-12-17T18:59:25.448Z"
-        }
-      ],
-      "rating": null,
-      "ratingCount": 0,
-      "regularPrice": 1799.99,
-      "saleEndDate": null,
-      "seller": "PRO OB",
-      "sku": "20435838",
-      "specs": {
-        "refresh": "144 Hz",
-        "screen": "15.6\""
-      },
-      "url": "https://www.bestbuy.ca/en-ca/product/open-box-msi-cyborg-a15-ai-15-6-144hz-gaming-laptop-amd-ryzen-7-260-16gb-ddr5-1tb-ssd-geforce-rtx-5060-windows-11-translucent-black/20435838"
     }
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-28T06:38:15.135Z"
+  "updatedAt": "2026-12-28T17:13:11.260Z"
 }
