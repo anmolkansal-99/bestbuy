@@ -170,18 +170,6 @@
       "sku": "18729614",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-lenovo-legion-s7-15imh5-laptop-15-6-1920x1080-fhd-core-i7-10875h-1tb-ssd-hard-drive-16gb-ram-nvidia-geforce-rtx-2060-8-cores-5-1-ghz-win/18729614"
     },
-    "18946682": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-10-29T21:22:11.629Z",
-      "goneAt": "2026-11-14T14:58:50.151Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/189/18946/18946682.jpeg",
-      "name": "Refurbished (Excellent) Acer Nitro V 15 ANV15-51 Laptop (2023) | 15.6\" 1920x1080 FHD | Core i5 - 13420H - 512GB SSD Hard Drive - 16GB RAM - Nvidia GeForce RTX 4050 | 8 cores @",
-      "price": 1179.99,
-      "regularPrice": 1499.99,
-      "sku": "18946682",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-acer-nitro-v-15-anv15-51-laptop-2023-15-6-1920x1080-fhd-core-i5-13420h-512gb-ssd-hard-drive-16gb-ram-nvidia-geforce-rtx-4050-8-cores/18946682"
-    },
     "18955605": {
       "brand": null,
       "condition": "Refurbished (Excellent)",
@@ -349,18 +337,6 @@
       "regularPrice": 1699,
       "sku": "19385816",
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-acer-nitro-lite-16-165hz-gaming-laptop-intel-core-i7-13620h-16gb-ddr5-512gb-ssd-rtx-4050-windows-11-home-w-1-year-warranty/19385816"
-    },
-    "19387501": {
-      "brand": null,
-      "condition": "Refurbished (Excellent)",
-      "firstSeenAt": "2026-11-10T17:58:31.682Z",
-      "goneAt": "2026-11-14T14:58:50.151Z",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/193/19387/19387501.jpeg",
-      "name": "Refurbished (Excellent) - ASUS V16 16\" 144Hz Gaming Laptop - Intel Core i7-240H - 16GB DDR5 - 1TB SSD - RTX 4050 - Windows 11 - Matte Black",
-      "price": 1069.95,
-      "regularPrice": 1499.95,
-      "sku": "19387501",
-      "url": "https://www.bestbuy.ca/en-ca/product/refurbished-excellent-asus-v16-16-144hz-gaming-laptop-intel-core-i7-240h-16gb-ddr5-1tb-ssd-rtx-4050-windows-11-matte-black/19387501"
     },
     "19387806": {
       "brand": null,
@@ -3714,5 +3690,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-29T08:09:55.638Z"
+  "updatedAt": "2026-12-29T16:29:55.665Z"
 }
