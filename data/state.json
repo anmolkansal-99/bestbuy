@@ -1862,7 +1862,7 @@
       "ratingCount": 0,
       "regularPrice": 1649.99,
       "relistedAt": "2026-12-23T20:43:02.503Z",
-      "saleEndDate": "2027-01-01T06:59:59.000Z",
+      "saleEndDate": "2027-02-01T06:59:59.000Z",
       "seller": "Price Slice",
       "sku": "18946338",
       "specs": {
@@ -2148,11 +2148,11 @@
         "storeOnly": false
       },
       "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19442/19442194.jpeg",
-      "lastPriceChangeAt": "2026-12-24T06:49:49.097Z",
+      "lastPriceChangeAt": "2026-12-29T01:05:05.083Z",
       "missCount": 0,
       "model": null,
       "name": "Refurbished(Excellent) ASUS TUF A15 Gaming Laptop, 15.6” 144Hz FHD Display, AMD Ryzen 5 7535HS , Nvidia GeForce RTX 2050, 8GB RAM, 512GB SSD, Wi-Fi 6, Wind 11 Home, Backlit",
-      "price": 1079.99,
+      "price": 1059.89,
       "priceHistory": [
         {
           "p": 1089.99,
@@ -2161,6 +2161,10 @@
         {
           "p": 1079.99,
           "t": "2026-12-24T06:49:49.097Z"
+        },
+        {
+          "p": 1059.89,
+          "t": "2026-12-29T01:05:05.083Z"
         }
       ],
       "rating": null,
@@ -3700,5 +3704,5 @@
   },
   "outage": null,
   "version": 1,
-  "updatedAt": "2026-12-28T17:13:11.260Z"
+  "updatedAt": "2026-12-29T01:05:05.083Z"
 }
