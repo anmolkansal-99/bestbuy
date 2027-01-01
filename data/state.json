@@ -3945,7 +3945,11 @@
       "url": "https://www.bestbuy.ca/en-ca/product/open-box-hyperx-omen-16-16-165hz-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-ram-512gb-ssd-geforce-rtx-5070/20454185"
     }
   },
-  "outage": null,
+  "outage": {
+    "alertedAt": null,
+    "error": "blocked:403",
+    "since": "2027-01-01T19:43:59.510Z"
+  },
   "version": 1,
-  "updatedAt": "2027-01-01T12:03:13.059Z"
+  "updatedAt": "2027-01-01T19:43:59.510Z"
 }
